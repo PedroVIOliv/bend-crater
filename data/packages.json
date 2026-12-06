@@ -1,4 +1,355 @@
 {
+  "0xc3d8cfa6c2ce06ca003fda87d84083a8": {
+    "hash": "0xc3d8cfa6c2ce06ca003fda87d84083a8",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 21156,
+      "effs/transport.c": 48079,
+      "effs/transport.js": 1362,
+      "grpc_runtime.bend": 113339,
+      "h2_conn.bend": 37907,
+      "h2_wire.bend": 48048,
+      "hpack.bend": 43587,
+      "json_runtime.bend": 116650,
+      "message_values.bend": 9871,
+      "package.bend": 679,
+      "runtime.bend": 16798,
+      "transport.bend": 5377
+    },
+    "name": "cameron-lyons-wirequill",
+    "version": "1.0.0.0",
+    "desc": "Package entry for publishing the shared Wirequill runtime modules to BendHub.",
+    "ts": 1796498344498,
+    "dependents": 0
+  },
+  "0xb4c7c1832d57cbb36d5136ea59e6be39": {
+    "hash": "0xb4c7c1832d57cbb36d5136ea59e6be39",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 20044,
+      "package.bend": 411,
+      "src/LICENSE": 1100,
+      "src/arrow.bend": 26162,
+      "src/arrow_layout.bend": 5663,
+      "src/byte_index.bend": 1633,
+      "src/catalog.bend": 41293,
+      "src/catalog_meta.bend": 16017,
+      "src/catalog_rows.bend": 9497,
+      "src/db.bend": 17940,
+      "src/effs/posix_store.c": 5520,
+      "src/effs/posix_store.js": 3939,
+      "src/file_bytes.bend": 2084,
+      "src/ipc_array.bend": 25317,
+      "src/ipc_dictionary.bend": 4926,
+      "src/ipc_flatbuffer.bend": 6701,
+      "src/ipc_read.bend": 41094,
+      "src/ipc_write.bend": 32832,
+      "src/parquet.bend": 18658,
+      "src/parquet_dremel.bend": 32036,
+      "src/parquet_gzip.bend": 51191,
+      "src/parquet_hybrid.bend": 4756,
+      "src/parquet_read.bend": 53937,
+      "src/parquet_snappy.bend": 13553,
+      "src/parquet_wire.bend": 14835,
+      "src/parquet_write.bend": 26942,
+      "src/parquet_zstd.bend": 127086,
+      "src/posix_store.bend": 3263,
+      "src/random_access_list.bend": 2518,
+      "src/sql.bend": 68331,
+      "src/sql_eval.bend": 68102,
+      "src/sql_group.bend": 10136,
+      "src/sql_lexer.bend": 11842,
+      "src/sql_order.bend": 8330,
+      "src/sql_parse.bend": 51386,
+      "src/sql_real.bend": 13414,
+      "src/sql_values.bend": 7721,
+      "src/sql_where.bend": 2906,
+      "src/store.bend": 17981,
+      "src/store_codec.bend": 51444,
+      "src/table.bend": 25280,
+      "src/table_validate.bend": 5321,
+      "src/utf8.bend": 4375
+    },
+    "name": "cameron-lyons-bend-arrow",
+    "version": "1.0.0.0",
+    "desc": "",
+    "ts": 1796498321276,
+    "dependents": 0
+  },
+  "0xe61814644bc2044ed8e3d6c018a2e7b5": {
+    "hash": "0xe61814644bc2044ed8e3d6c018a2e7b5",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 18790,
+      "binding.bend": 45669,
+      "checker.bend": 142300,
+      "decode.bend": 28189,
+      "effs/unix_connect.c": 2429,
+      "effs/unix_connect.js": 2124,
+      "files.bend": 16955,
+      "generate.bend": 9199,
+      "lexer.bend": 15653,
+      "migrations.bend": 13671,
+      "model.bend": 1819,
+      "package.bend": 974,
+      "rows.bend": 1583,
+      "runtime.bend": 59863,
+      "schema.bend": 65218,
+      "scripts.bend": 12259,
+      "url.bend": 19987
+    },
+    "name": "cameron-lyons-typed-sql",
+    "version": "1.0.0.0",
+    "desc": "Package entry for publishing to BendHub:",
+    "ts": 1796498296017,
+    "dependents": 0
+  },
+  "0x6056f539ae83aec50e2ce63d9a1d23df": {
+    "hash": "0x6056f539ae83aec50e2ce63d9a1d23df",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 14760,
+      "grpc_runtime.bend": 52972,
+      "message_values.bend": 9871,
+      "package.bend": 436,
+      "runtime.bend": 16798
+    },
+    "name": "cameron-lyons-wirequill",
+    "version": "0.2.0.0",
+    "desc": "Package entry for publishing the shared Wirequill runtime modules to BendHub:",
+    "ts": 1796446422936,
+    "dependents": 0
+  },
+  "0xe11676797dff749f25bc6442c870567c": {
+    "hash": "0xe11676797dff749f25bc6442c870567c",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 15639,
+      "package.bend": 277,
+      "src/LICENSE": 1100,
+      "src/arrow.bend": 2207,
+      "src/arrow_layout.bend": 5663,
+      "src/byte_index.bend": 1633,
+      "src/catalog.bend": 19101,
+      "src/catalog_rows.bend": 6986,
+      "src/db.bend": 16564,
+      "src/file_bytes.bend": 2084,
+      "src/ipc_array.bend": 10878,
+      "src/ipc_dictionary.bend": 4950,
+      "src/ipc_flatbuffer.bend": 6701,
+      "src/ipc_read.bend": 17511,
+      "src/ipc_write.bend": 14960,
+      "src/parquet.bend": 1926,
+      "src/parquet_hybrid.bend": 4906,
+      "src/parquet_read.bend": 30081,
+      "src/parquet_snappy.bend": 6594,
+      "src/parquet_wire.bend": 14835,
+      "src/parquet_write.bend": 14777,
+      "src/random_access_list.bend": 2518,
+      "src/sql.bend": 7324,
+      "src/sql_eval.bend": 13178,
+      "src/sql_group.bend": 3073,
+      "src/sql_lexer.bend": 11663,
+      "src/sql_order.bend": 6733,
+      "src/sql_parse.bend": 19039,
+      "src/sql_real.bend": 13414,
+      "src/sql_values.bend": 7721,
+      "src/sql_where.bend": 11505,
+      "src/store.bend": 20313,
+      "src/table.bend": 5777,
+      "src/table_validate.bend": 2609,
+      "src/utf8.bend": 4375
+    },
+    "name": "cameron-lyons-bend-arrow",
+    "version": "0.2.0.0",
+    "desc": "",
+    "ts": 1796446416521,
+    "dependents": 0
+  },
+  "0xa45b58b0a3a398eab6b4e4d3daa9d6ad": {
+    "hash": "0xa45b58b0a3a398eab6b4e4d3daa9d6ad",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 16845,
+      "binding.bend": 21929,
+      "checker.bend": 23136,
+      "decode.bend": 2851,
+      "files.bend": 15414,
+      "generate.bend": 9127,
+      "lexer.bend": 10140,
+      "migrations.bend": 8491,
+      "model.bend": 1251,
+      "package.bend": 829,
+      "rows.bend": 272,
+      "runtime.bend": 21359,
+      "schema.bend": 34169,
+      "scripts.bend": 11490
+    },
+    "name": "cameron-lyons-typed-sql",
+    "version": "0.2.0.0",
+    "desc": "Package entry for publishing to BendHub:",
+    "ts": 1796446406782,
+    "dependents": 0
+  },
+  "0xc07b46993cbb403bcfeb8628a9e44045": {
+    "hash": "0xc07b46993cbb403bcfeb8628a9e44045",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 14487,
+      "binding.bend": 21929,
+      "checker.bend": 23136,
+      "decode.bend": 3601,
+      "files.bend": 15339,
+      "generate.bend": 9113,
+      "lexer.bend": 10140,
+      "migrations.bend": 3581,
+      "model.bend": 1251,
+      "package.bend": 729,
+      "runtime.bend": 20508,
+      "schema.bend": 34169,
+      "scripts.bend": 11490
+    },
+    "name": "cameron-lyons-typed-sql",
+    "version": "0.1.0.0",
+    "desc": "Package entry for publishing to BendHub:",
+    "ts": 1796441563904,
+    "dependents": 0
+  },
+  "0x2e1b3f0fef5790e2260c9875391c0759": {
+    "hash": "0x2e1b3f0fef5790e2260c9875391c0759",
+    "files": {
+      "LICENSE": 1100,
+      "README.md": 11826,
+      "package.bend": 277,
+      "src/LICENSE": 1100,
+      "src/arrow.bend": 2207,
+      "src/arrow_layout.bend": 5663,
+      "src/byte_index.bend": 1633,
+      "src/catalog.bend": 18107,
+      "src/catalog_rows.bend": 6105,
+      "src/db.bend": 15295,
+      "src/file_bytes.bend": 2045,
+      "src/ipc_array.bend": 10878,
+      "src/ipc_dictionary.bend": 4950,
+      "src/ipc_flatbuffer.bend": 6701,
+      "src/ipc_read.bend": 17511,
+      "src/ipc_write.bend": 14960,
+      "src/parquet.bend": 1926,
+      "src/parquet_hybrid.bend": 4906,
+      "src/parquet_read.bend": 30081,
+      "src/parquet_snappy.bend": 6594,
+      "src/parquet_wire.bend": 14835,
+      "src/parquet_write.bend": 14777,
+      "src/random_access_list.bend": 2518,
+      "src/sql.bend": 7324,
+      "src/sql_eval.bend": 13144,
+      "src/sql_group.bend": 3073,
+      "src/sql_lexer.bend": 4648,
+      "src/sql_order.bend": 6733,
+      "src/sql_parse.bend": 15112,
+      "src/sql_real.bend": 6110,
+      "src/sql_values.bend": 5570,
+      "src/sql_where.bend": 11421,
+      "src/store.bend": 13915,
+      "src/table.bend": 1268,
+      "src/table_validate.bend": 2576,
+      "src/utf8.bend": 4375
+    },
+    "name": "cameron-lyons-bend-arrow",
+    "version": "0.1.0.0",
+    "desc": "",
+    "ts": 1796441517775,
+    "dependents": 0
+  },
+  "0x2ab95cf30358a593b53d53d685a4ab28": {
+    "hash": "0x2ab95cf30358a593b53d53d685a4ab28",
+    "files": {
+      "LAWS.bend": 19030,
+      "LICENSE": 1098,
+      "PROOF.bend": 60890,
+      "README.md": 15089,
+      "cov.bend": 54010,
+      "io.bend": 1917,
+      "publish.bend": 764,
+      "risk.bend": 107003,
+      "subspace_svd.bend": 16645
+    },
+    "name": "bend-quant-risk",
+    "version": "0.1.2.0",
+    "desc": "Factor model transformations, out-of-sample risk evaluation, fundamental factor models & covariance estimation (Ledoit-Wolf, DCC, STVU, Newey-West/Cohen HAC, Cai clustering, causal log-MAD winsorization, multi-region linking, currency rebasing, single-pass causal rolling fundamental & push-out hybrid models), and statistical factor models (PCA/SVD, subspace iteration, PPCA, RMT shrinkage, Bai-Ng, Procrustes alignment) with 51 proved structural symmetry, strict causality, no-lookahead, parallel-equivalence, and dimension-guard laws. Source: https://github.com/robinmarin/bend-quant/tree/main/risk",
+    "ts": 1796050555772,
+    "dependents": 0
+  },
+  "0xbce7c21ab5e884235ced466c8e5fe242": {
+    "hash": "0xbce7c21ab5e884235ced466c8e5fe242",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 5951,
+      "effs/process.c": 28740,
+      "effs/process.js": 22166,
+      "process.bend": 5529
+    },
+    "name": "bend-kit-process",
+    "version": "0.5.2.5",
+    "desc": "Subprocesses and process-level OS access, with byte-exact input and output.",
+    "ts": 1795974347880,
+    "dependents": 0
+  },
+  "0x541e18196d74b5837e33acb4d6c3db64": {
+    "hash": "0x541e18196d74b5837e33acb4d6c3db64",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 2282,
+      "effs/sqlite.c": 18424,
+      "effs/sqlite.js": 12476,
+      "sqlite.bend": 2675
+    },
+    "name": "bend-kit-sqlite",
+    "version": "0.1.0.2",
+    "desc": "Prepared SQLite statements through libsqlite3. Source: https://github.com/paymog/bend-kit/tree/main/sqlite",
+    "ts": 1795970197014,
+    "dependents": 0
+  },
+  "0x8ec67f2e1f7c722e8add8e3e607a1ca3": {
+    "hash": "0x8ec67f2e1f7c722e8add8e3e607a1ca3",
+    "files": {
+      "LICENSE": 1096,
+      "algorithm.bend": 24819,
+      "bounds.bend": 1387,
+      "individual.bend": 4837,
+      "lib.bend": 4345,
+      "non_dominated_sort.bend": 8936,
+      "normalization.bend": 23678,
+      "polynomial_mutation.bend": 4990,
+      "problems.bend": 20016,
+      "reference_directions.bend": 4028,
+      "rng.bend": 2536,
+      "sbx.bend": 7137,
+      "survival.bend": 46818,
+      "tournament.bend": 11256,
+      "util.bend": 10402
+    },
+    "name": "unified-nsga-iii",
+    "version": "0.2.3.0",
+    "desc": "Core + pass-2 facade. Importing this file is the module graph check:",
+    "ts": 1795933344935,
+    "dependents": 0
+  },
+  "0x5bfd52f81e45cddb6764fe818d4035f6": {
+    "hash": "0x5bfd52f81e45cddb6764fe818d4035f6",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 40098,
+      "inspect.bend": 4332,
+      "model.bend": 49974,
+      "runner.bend": 38252
+    },
+    "name": "bend-kit-runner",
+    "version": "0.22.0.14",
+    "desc": "Durable job runner: a journaled scheduler queue, bounded by a resources pool, with retry and a breaker per target. Source: https://github.com/paymog/bend-kit/tree/main/runner",
+    "ts": 1795919848152,
+    "dependents": 0
+  },
   "0x224775e74e68c519d296abd534ff17c1": {
     "hash": "0x224775e74e68c519d296abd534ff17c1",
     "files": {
@@ -567,7 +918,7 @@
     "version": "0.3.0.6",
     "desc": "Clocks, Duration and Instant, Gregorian dates, RFC 3339 and HTTP-date text, and TZif time zones. Source: https://github.com/paymog/bend-kit/tree/main/time",
     "ts": 1795839363594,
-    "dependents": 9
+    "dependents": 10
   },
   "0xaa891b4b5d6c2b590e4263d2eaf9870c": {
     "hash": "0xaa891b4b5d6c2b590e4263d2eaf9870c",
@@ -1199,7 +1550,7 @@
     "version": "0.4.0.2",
     "desc": "Append-only journal: checksummed frames, fsync'd appends, and crash recovery of the committed prefix. Source: https://github.com/paymog/bend-kit/tree/main/journal",
     "ts": 1795735794930,
-    "dependents": 9
+    "dependents": 10
   },
   "0xe099961454a996305fd5466f369a64a0": {
     "hash": "0xe099961454a996305fd5466f369a64a0",
@@ -1349,7 +1700,7 @@
     "version": "0.4.0.3",
     "desc": "POSIX paths plus directory and metadata effects. Source: https://github.com/paymog/bend-kit/tree/main/files",
     "ts": 1795734216453,
-    "dependents": 19
+    "dependents": 20
   },
   "0xca9dfb5c846431be07849e0dbdac4c47": {
     "hash": "0xca9dfb5c846431be07849e0dbdac4c47",
@@ -1362,7 +1713,7 @@
     "version": "0.5.0.3",
     "desc": "UTF-8 encoding and decoding between text and Bytes. Source: https://github.com/paymog/bend-kit/tree/main/encoding",
     "ts": 1795734168620,
-    "dependents": 33
+    "dependents": 34
   },
   "0x1e5aae537df7033bc4332af70158a057": {
     "hash": "0x1e5aae537df7033bc4332af70158a057",
@@ -1469,7 +1820,7 @@
     "version": "0.3.3.3",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795732647480,
-    "dependents": 91
+    "dependents": 93
   },
   "0x5f3b2cd639b1da7233d7ef0e921e4bc5": {
     "hash": "0x5f3b2cd639b1da7233d7ef0e921e4bc5",
@@ -2909,7 +3260,7 @@
     "version": "0.1.1.0",
     "desc": "Factor risk decomposition, analytical and constrained/turnover-aware MVO (Woodbury-preconditioned ADMM), hedging, dynamic Kelly/Grossman-Zhou risk sizing, and ex-post performance attribution with 33 proved structural, validation, parallel-equivalence, and causality laws. Source: https://github.com/robinmarin/bend-quant/tree/main/portfolio",
     "ts": 1795642890193,
-    "dependents": 1
+    "dependents": 2
   },
   "0x868deae626c42bd4c69da030be0090fc": {
     "hash": "0x868deae626c42bd4c69da030be0090fc",
@@ -2926,7 +3277,7 @@
     "version": "0.1.1.0",
     "desc": "Dense float32 linear algebra: Cholesky, triangular solves, Woodbury, thin Householder QR, least squares (OLS, WLS, constrained), cyclic Jacobi eigendecomposition, SPD powers, thin SVD, pseudoinverse, and Procrustes, with proved shape, transpose, symmetry, and triangular zero laws. Source: https://github.com/robinmarin/bend-quant/tree/main/linalg",
     "ts": 1795642621154,
-    "dependents": 2
+    "dependents": 3
   },
   "0x30b48f929ad05c014067070a208d22a8": {
     "hash": "0x30b48f929ad05c014067070a208d22a8",
@@ -5910,7 +6261,7 @@
     "version": "0.3.1.1",
     "desc": "Postgres client: protocol 3.0 over TCP or TLS, SCRAM-SHA-256, prepared queries, and a pool. Source: https://github.com/paymog/bend-kit/tree/main/postgres",
     "ts": 1795326694330,
-    "dependents": 0
+    "dependents": 3
   },
   "0xf3980d2e7b28e36617f29887ff86dadb": {
     "hash": "0xf3980d2e7b28e36617f29887ff86dadb",
@@ -5981,7 +6332,7 @@
     "version": "0.4.4.0",
     "desc": "Pure deadline queues and bounded fixed-rate/fixed-delay recurrence over exact clock ticks.",
     "ts": 1795324888704,
-    "dependents": 23
+    "dependents": 24
   },
   "0x8467cd20471d28e9b48b4b6b0dcdcd3f": {
     "hash": "0x8467cd20471d28e9b48b4b6b0dcdcd3f",
@@ -6006,7 +6357,7 @@
     "version": "0.2.2.0",
     "desc": "Pure bounded protobuf wire codec over Bytes. https://github.com/paymog/bend-kit/tree/main/protobuf",
     "ts": 1795324827205,
-    "dependents": 0
+    "dependents": 2
   },
   "0x35b944d5d0085a902386d84a3c62a1e8": {
     "hash": "0x35b944d5d0085a902386d84a3c62a1e8",
@@ -6146,7 +6497,7 @@
     "version": "0.4.0.1",
     "desc": "POSIX paths plus directory and metadata effects. Source: https://github.com/paymog/bend-kit/tree/main/files",
     "ts": 1795323407903,
-    "dependents": 44
+    "dependents": 47
   },
   "0xbfcf01f5908bfcd8a7e6b4ce550a378b": {
     "hash": "0xbfcf01f5908bfcd8a7e6b4ce550a378b",
@@ -6410,7 +6761,7 @@
     "version": "0.1.4.0",
     "desc": "IEEE 754 binary64 arithmetic and square root. Source: https://github.com/paymog/bend-kit/tree/main/f64",
     "ts": 1795306017547,
-    "dependents": 8
+    "dependents": 9
   },
   "0x6b1194cc1193c5eafee91a6c19ea71b6": {
     "hash": "0x6b1194cc1193c5eafee91a6c19ea71b6",
@@ -6638,7 +6989,7 @@
     "version": "0.2.1.0",
     "desc": "Packed F32 arrays: get, set, slice, concat, map, fold, zip, dot, sum, max, and little- or big-endian Bytes and files. Source: https://github.com/paymog/bend-kit/tree/main/f32array",
     "ts": 1795231881027,
-    "dependents": 7
+    "dependents": 8
   },
   "0x0fe59af595d11753cb2b2a81171ef957": {
     "hash": "0x0fe59af595d11753cb2b2a81171ef957",
@@ -6735,7 +7086,7 @@
     "version": "0.1.6.0",
     "desc": "Generic collections: maps, a vector, a deque and a priority queue. Source: https://github.com/paymog/bend-kit/tree/main/collections",
     "ts": 1795215816771,
-    "dependents": 68
+    "dependents": 69
   },
   "0xdbb8f0e6f7815a8e55eae3129b6e3659": {
     "hash": "0xdbb8f0e6f7815a8e55eae3129b6e3659",
@@ -6840,7 +7191,7 @@
     "version": "0.5.0.1",
     "desc": "UTF-8 encoding and decoding between text and Bytes. Source: https://github.com/paymog/bend-kit/tree/main/encoding",
     "ts": 1795203421573,
-    "dependents": 60
+    "dependents": 63
   },
   "0x3b8b529737016d7cc85d4d3a065cef0e": {
     "hash": "0x3b8b529737016d7cc85d4d3a065cef0e",
@@ -6872,7 +7223,7 @@
     "version": "0.3.3.1",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795202204677,
-    "dependents": 170
+    "dependents": 175
   },
   "0xd8f70327683b21776ccf8aa205a4e092": {
     "hash": "0xd8f70327683b21776ccf8aa205a4e092",
@@ -8455,7 +8806,7 @@
     "version": "0.10.0.0",
     "desc": "The package entry: `bend package.bend --publish bend-kube-runtime@X.Y.Z.0`",
     "ts": 1794938416030,
-    "dependents": 0
+    "dependents": 1
   },
   "0xc144f18a60e8e11038261a7ead2523c1": {
     "hash": "0xc144f18a60e8e11038261a7ead2523c1",
@@ -21850,7 +22201,7 @@
     "version": "0.4.8.0",
     "desc": "Byte-exact TCP, UDP, and TLS sockets. Source: https://github.com/paymog/bend-kit/tree/main/wire",
     "ts": 1793410672342,
-    "dependents": 22
+    "dependents": 23
   },
   "0xd69d0935f61b6b857f19d03d9f46fddc": {
     "hash": "0xd69d0935f61b6b857f19d03d9f46fddc",
@@ -22481,7 +22832,7 @@
     "version": "0.3.0.0",
     "desc": "Retry policy: a shared attempt budget, an operation deadline, bounded backoff, and a circuit breaker.",
     "ts": 1793193233530,
-    "dependents": 103
+    "dependents": 104
   },
   "0x92a0303baba9178f097241191a0ae2fb": {
     "hash": "0x92a0303baba9178f097241191a0ae2fb",
@@ -31736,7 +32087,7 @@
     "version": "0.1.0.1",
     "desc": "Prepared SQLite statements through libsqlite3. Source: https://github.com/paymog/bend-kit/tree/main/sqlite",
     "ts": 1791572010532,
-    "dependents": 11
+    "dependents": 14
   },
   "0x46b9429cbffa7a8c1111ce19c60a3d6a": {
     "hash": "0x46b9429cbffa7a8c1111ce19c60a3d6a",
@@ -31927,7 +32278,7 @@
     "version": "0.1.0.0",
     "desc": "Bounded capacity pools with affine reservations: reserve, release, split, and combine.",
     "ts": 1791511862755,
-    "dependents": 124
+    "dependents": 125
   },
   "0xeaee3c88886bfae971db9dcf3cde0759": {
     "hash": "0xeaee3c88886bfae971db9dcf3cde0759",
@@ -36765,7 +37116,7 @@
     "version": "0.2.0.0",
     "desc": "Fixed-width integers U8, U16, U64, I32 and I64: wrapping, checked and saturating arithmetic, and text in radix 2 to 36.",
     "ts": 1790516996356,
-    "dependents": 141
+    "dependents": 144
   },
   "0xea2956cd4e05ac318643319cb7fb3c29": {
     "hash": "0xea2956cd4e05ac318643319cb7fb3c29",
