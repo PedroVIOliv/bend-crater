@@ -1,4 +1,149 @@
 {
+  "0x092fb321e0bc3bfd46a50d47768757f0": {
+    "hash": "0x092fb321e0bc3bfd46a50d47768757f0",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 7212,
+      "hpack.bend": 23344,
+      "http2.bend": 63391,
+      "huffman.bend": 26339
+    },
+    "name": "bend-kit-http2",
+    "version": "0.6.0.3",
+    "desc": "RFC 9113 HTTP/2 client and frames, with RFC 7541 HPACK over packed Bytes.",
+    "ts": 1796819845738,
+    "dependents": 0
+  },
+  "0x33b184d4b4a9c5af6121fdbfc2e39bb1": {
+    "hash": "0x33b184d4b4a9c5af6121fdbfc2e39bb1",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 16752,
+      "admission.bend": 13306,
+      "completion.bend": 1805,
+      "http.bend": 163777,
+      "pure.bend": 142030
+    },
+    "name": "bend-kit-http",
+    "version": "0.45.1.6",
+    "desc": "HTTP/1.1 and HTTP/2 client, with an HTTP/1.1 server. Source: https://github.com/paymog/bend-kit/tree/main/http",
+    "ts": 1796817799095,
+    "dependents": 0
+  },
+  "0x6f31a9b990e7a99f446f883b9fff6c1a": {
+    "hash": "0x6f31a9b990e7a99f446f883b9fff6c1a",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 16314,
+      "admission.bend": 13306,
+      "completion.bend": 1805,
+      "http.bend": 163777,
+      "pure.bend": 141985
+    },
+    "name": "bend-kit-http",
+    "version": "0.45.1.5",
+    "desc": "HTTP/1.1 and HTTP/2 client, with an HTTP/1.1 server. Source: https://github.com/paymog/bend-kit/tree/main/http",
+    "ts": 1796812799747,
+    "dependents": 0
+  },
+  "0x1c86b541c710c578904b3932e7317062": {
+    "hash": "0x1c86b541c710c578904b3932e7317062",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 16314,
+      "admission.bend": 13306,
+      "completion.bend": 1805,
+      "http.bend": 163777,
+      "pure.bend": 141746
+    },
+    "name": "bend-kit-http",
+    "version": "0.45.1.4",
+    "desc": "HTTP/1.1 and HTTP/2 client, with an HTTP/1.1 server. Source: https://github.com/paymog/bend-kit/tree/main/http",
+    "ts": 1796802856246,
+    "dependents": 0
+  },
+  "0x6438006954337b510f55f62d585ff9e2": {
+    "hash": "0x6438006954337b510f55f62d585ff9e2",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 16314,
+      "admission.bend": 13306,
+      "completion.bend": 1805,
+      "http.bend": 163777,
+      "pure.bend": 142322
+    },
+    "name": "bend-kit-http",
+    "version": "0.45.1.3",
+    "desc": "HTTP/1.1 and HTTP/2 client, with an HTTP/1.1 server. Source: https://github.com/paymog/bend-kit/tree/main/http",
+    "ts": 1796796148695,
+    "dependents": 0
+  },
+  "0x3d29241122558ffe143b8e0bb9236fb2": {
+    "hash": "0x3d29241122558ffe143b8e0bb9236fb2",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 39641,
+      "inspect.bend": 4332,
+      "model.bend": 50041,
+      "runner.bend": 38252
+    },
+    "name": "bend-kit-runner",
+    "version": "0.22.0.16",
+    "desc": "Durable job runner: a journaled scheduler queue, bounded by a resources pool, with retry and a breaker per target. Source: https://github.com/paymog/bend-kit/tree/main/runner",
+    "ts": 1796790526074,
+    "dependents": 0
+  },
+  "0x0e34ba1cf6853295f057fdd5402b7301": {
+    "hash": "0x0e34ba1cf6853295f057fdd5402b7301",
+    "files": {
+      "Functor.bend": 1344,
+      "LICENSE": 1065,
+      "bend-squares/Adj.bend": 9378,
+      "bend-squares/Back.bend": 2881,
+      "bend-squares/Equiv.bend": 5746,
+      "bend-squares/Free.bend": 16228,
+      "bend-squares/Functor.bend": 6771,
+      "bend-squares/Galois.bend": 7283,
+      "bend-squares/LICENSE": 1065,
+      "bend-squares/Order.bend": 6277,
+      "bend-squares/Square.bend": 7277,
+      "bend-squares/examples/ana/Kern.bend": 4903,
+      "bend-squares/examples/ana/LAWS.bend": 6239,
+      "bend-squares/examples/ana/PROOF.bend": 8226,
+      "bend-squares/examples/bendbis/LAWS.bend": 3953,
+      "bend-squares/examples/bendbis/PROOF.bend": 5250,
+      "bend-squares/examples/bendbis/Prog.bend": 5613,
+      "bend-squares/examples/cata/Core.bend": 31823,
+      "bend-squares/examples/cata/Facts.bend": 22317,
+      "bend-squares/examples/cata/LAWS.bend": 5913,
+      "bend-squares/examples/cata/Lang.bend": 2550,
+      "bend-squares/examples/cata/PROOF.bend": 5790,
+      "bend-squares/examples/stack/LAWS.bend": 2244,
+      "bend-squares/examples/stack/PROOF.bend": 2943,
+      "bend-squares/examples/stack/Stack.bend": 4274
+    },
+    "name": "hhefesto-squares",
+    "version": "1.0.0.0",
+    "desc": "bend-squares on the Bend hub: the package's entry. It imports every",
+    "ts": 1796790068916,
+    "dependents": 0
+  },
+  "0xbebed36e1a610004268c0e9f42dce28c": {
+    "hash": "0xbebed36e1a610004268c0e9f42dce28c",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8226,
+      "effs/journal.c": 5449,
+      "effs/journal.js": 2469,
+      "journal.bend": 6063,
+      "pure.bend": 13251
+    },
+    "name": "bend-kit-journal",
+    "version": "0.4.0.3",
+    "desc": "Append-only journal: checksummed frames, fsync'd appends, and crash recovery of the committed prefix. Source: https://github.com/paymog/bend-kit/tree/main/journal",
+    "ts": 1796786487341,
+    "dependents": 1
+  },
   "0x31ae4928bfcd53e70ebb18af7927c0d5": {
     "hash": "0x31ae4928bfcd53e70ebb18af7927c0d5",
     "files": {
@@ -2096,7 +2241,7 @@
     "version": "0.8.1.0",
     "desc": "DNS host lookup. Source: https://github.com/paymog/bend-kit/tree/main/dns",
     "ts": 1795873252543,
-    "dependents": 5
+    "dependents": 9
   },
   "0x7b7f0fddc5864dd347b6cd27c5010025": {
     "hash": "0x7b7f0fddc5864dd347b6cd27c5010025",
@@ -2187,7 +2332,7 @@
     "version": "0.3.0.6",
     "desc": "Clocks, Duration and Instant, Gregorian dates, RFC 3339 and HTTP-date text, and TZif time zones. Source: https://github.com/paymog/bend-kit/tree/main/time",
     "ts": 1795839363594,
-    "dependents": 12
+    "dependents": 17
   },
   "0xaa891b4b5d6c2b590e4263d2eaf9870c": {
     "hash": "0xaa891b4b5d6c2b590e4263d2eaf9870c",
@@ -2231,7 +2376,7 @@
     "version": "0.4.9.0",
     "desc": "Byte-exact TCP, UDP, and TLS sockets. Source: https://github.com/paymog/bend-kit/tree/main/wire",
     "ts": 1795803414068,
-    "dependents": 8
+    "dependents": 12
   },
   "0x1d4b2535e6491657ff96658aa477419b": {
     "hash": "0x1d4b2535e6491657ff96658aa477419b",
@@ -2451,7 +2596,7 @@
     "version": "0.7.0.5",
     "desc": "DEFLATE, gzip, and zlib encoding and decoding (RFC 1951, 1952, 1950) over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/zlib",
     "ts": 1795770370970,
-    "dependents": 5
+    "dependents": 9
   },
   "0xe9de537bcc3a5a4470f5c22e0269ea66": {
     "hash": "0xe9de537bcc3a5a4470f5c22e0269ea66",
@@ -2885,7 +3030,7 @@
     "version": "0.3.2.4",
     "desc": "Non-cryptographic hashes over Bytes: FNV-1a, xxHash, SipHash-1-3 and SipHash-2-4, CRC-32, and Adler-32. Source: https://github.com/paymog/bend-kit/tree/main/hash",
     "ts": 1795734285037,
-    "dependents": 12
+    "dependents": 13
   },
   "0xe98f8b28384c0d4ce898e0edeff76910": {
     "hash": "0xe98f8b28384c0d4ce898e0edeff76910",
@@ -2941,7 +3086,7 @@
     "version": "0.7.3.2",
     "desc": "JSON values, parsed and encoded as RFC 8259. Source: https://github.com/paymog/bend-kit/tree/main/json",
     "ts": 1795734237392,
-    "dependents": 33
+    "dependents": 37
   },
   "0xca891e69639533341ba7ff9e767b9df8": {
     "hash": "0xca891e69639533341ba7ff9e767b9df8",
@@ -2969,7 +3114,7 @@
     "version": "0.4.0.3",
     "desc": "POSIX paths plus directory and metadata effects. Source: https://github.com/paymog/bend-kit/tree/main/files",
     "ts": 1795734216453,
-    "dependents": 21
+    "dependents": 22
   },
   "0xca9dfb5c846431be07849e0dbdac4c47": {
     "hash": "0xca9dfb5c846431be07849e0dbdac4c47",
@@ -2982,7 +3127,7 @@
     "version": "0.5.0.3",
     "desc": "UTF-8 encoding and decoding between text and Bytes. Source: https://github.com/paymog/bend-kit/tree/main/encoding",
     "ts": 1795734168620,
-    "dependents": 36
+    "dependents": 41
   },
   "0x1e5aae537df7033bc4332af70158a057": {
     "hash": "0x1e5aae537df7033bc4332af70158a057",
@@ -3039,7 +3184,7 @@
     "version": "0.6.0.2",
     "desc": "RFC 9113 HTTP/2 client and frames, with RFC 7541 HPACK over packed Bytes.",
     "ts": 1795734024962,
-    "dependents": 5
+    "dependents": 9
   },
   "0xff8f06d48726346db34459acafd342d7": {
     "hash": "0xff8f06d48726346db34459acafd342d7",
@@ -3089,7 +3234,7 @@
     "version": "0.3.3.3",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795732647480,
-    "dependents": 105
+    "dependents": 112
   },
   "0x5f3b2cd639b1da7233d7ef0e921e4bc5": {
     "hash": "0x5f3b2cd639b1da7233d7ef0e921e4bc5",
@@ -7601,7 +7746,7 @@
     "version": "0.4.4.0",
     "desc": "Pure deadline queues and bounded fixed-rate/fixed-delay recurrence over exact clock ticks.",
     "ts": 1795324888704,
-    "dependents": 25
+    "dependents": 26
   },
   "0x8467cd20471d28e9b48b4b6b0dcdcd3f": {
     "hash": "0x8467cd20471d28e9b48b4b6b0dcdcd3f",
@@ -8355,7 +8500,7 @@
     "version": "0.1.6.0",
     "desc": "Generic collections: maps, a vector, a deque and a priority queue. Source: https://github.com/paymog/bend-kit/tree/main/collections",
     "ts": 1795215816771,
-    "dependents": 70
+    "dependents": 71
   },
   "0xdbb8f0e6f7815a8e55eae3129b6e3659": {
     "hash": "0xdbb8f0e6f7815a8e55eae3129b6e3659",
@@ -24101,7 +24246,7 @@
     "version": "0.3.0.0",
     "desc": "Retry policy: a shared attempt budget, an operation deadline, bounded backoff, and a circuit breaker.",
     "ts": 1793193233530,
-    "dependents": 105
+    "dependents": 106
   },
   "0x92a0303baba9178f097241191a0ae2fb": {
     "hash": "0x92a0303baba9178f097241191a0ae2fb",
@@ -33203,7 +33348,7 @@
     "version": "0.2.0.0",
     "desc": "Parallel map and reduce over lists and arrays, a worker pool, select over channels, and timeouts.",
     "ts": 1791573863162,
-    "dependents": 35
+    "dependents": 39
   },
   "0x6eaf476c39756d18630510c519770168": {
     "hash": "0x6eaf476c39756d18630510c519770168",
@@ -33547,7 +33692,7 @@
     "version": "0.1.0.0",
     "desc": "Bounded capacity pools with affine reservations: reserve, release, split, and combine.",
     "ts": 1791511862755,
-    "dependents": 126
+    "dependents": 131
   },
   "0xeaee3c88886bfae971db9dcf3cde0759": {
     "hash": "0xeaee3c88886bfae971db9dcf3cde0759",
@@ -38088,7 +38233,7 @@
     "version": "0.4.1.0",
     "desc": "URL parsing, resolution, and percent-encoding (RFC 3986). Source: https://github.com/paymog/bend-kit/tree/main/url",
     "ts": 1790526635864,
-    "dependents": 194
+    "dependents": 198
   },
   "0xa3dc0f6e3963608e4608a1017272cf4f": {
     "hash": "0xa3dc0f6e3963608e4608a1017272cf4f",
@@ -38385,7 +38530,7 @@
     "version": "0.2.0.0",
     "desc": "Fixed-width integers U8, U16, U64, I32 and I64: wrapping, checked and saturating arithmetic, and text in radix 2 to 36.",
     "ts": 1790516996356,
-    "dependents": 146
+    "dependents": 150
   },
   "0xea2956cd4e05ac318643319cb7fb3c29": {
     "hash": "0xea2956cd4e05ac318643319cb7fb3c29",
