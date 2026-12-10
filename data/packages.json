@@ -1,4 +1,214 @@
 {
+  "0x0a8a19092447b41ee79b75c814107bc7": {
+    "hash": "0x0a8a19092447b41ee79b75c814107bc7",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8103,
+      "fold.bend": 89990,
+      "regex.bend": 157636
+    },
+    "name": "bend-kit-regex",
+    "version": "0.10.0.3",
+    "desc": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex",
+    "ts": 1796871811080,
+    "dependents": 0
+  },
+  "0xce8ecf2edbb88393aca4fb1eb9ebb7ab": {
+    "hash": "0xce8ecf2edbb88393aca4fb1eb9ebb7ab",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8103,
+      "fold.bend": 89990,
+      "regex.bend": 157196
+    },
+    "name": "bend-kit-regex",
+    "version": "0.10.0.2",
+    "desc": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex",
+    "ts": 1796862550305,
+    "dependents": 0
+  },
+  "0x8e56361bfbf921f615f2a7839d24139a": {
+    "hash": "0x8e56361bfbf921f615f2a7839d24139a",
+    "files": {
+      "LICENSE": 1103,
+      "language/decreasing_call.bend": 10851,
+      "language/forward_reference.bend": 4494,
+      "language/reused_binder.bend": 11554,
+      "language/unneeded_plus.bend": 7224,
+      "layout/canon_import_path.bend": 4147,
+      "layout/case.bend": 10747,
+      "layout/directive_order.bend": 5916,
+      "layout/format.bend": 66035,
+      "layout/imports.bend": 7894,
+      "lib/linter/directives/impl.bend": 32681,
+      "lib/linter/directives/spec.bend": 2603,
+      "lib/linter/shared/text/impl.bend": 11853,
+      "lib/linter/shared/text/spec.bend": 2090,
+      "no_unused/imports.bend": 3792,
+      "performance/append_in_loop.bend": 8275,
+      "performance/bang_after_fork.bend": 7280,
+      "performance/dead_accumulator.bend": 5487,
+      "performance/deep_call_in_fork.bend": 9508,
+      "performance/drop_in_bang.bend": 3087,
+      "performance/eager_branch.bend": 11014,
+      "performance/gpu_fit.bend": 13044,
+      "performance/list_index_loop.bend": 10647,
+      "performance/loop_invariant_call.bend": 10288,
+      "performance/missed_fork.bend": 17882,
+      "performance/repeated_call.bend": 10933,
+      "performance/template_value_field.bend": 7023,
+      "performance/unused_result.bend": 6710,
+      "rules.bend": 1112
+    },
+    "name": "bend-lint-rules",
+    "version": "0.3.9.0",
+    "desc": "",
+    "ts": 1796860556268,
+    "dependents": 0
+  },
+  "0xf6a48cb61a809ee2d92a61732cce99d9": {
+    "hash": "0xf6a48cb61a809ee2d92a61732cce99d9",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8103,
+      "fold.bend": 89990,
+      "regex.bend": 158231
+    },
+    "name": "bend-kit-regex",
+    "version": "0.10.0.1",
+    "desc": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex",
+    "ts": 1796859665215,
+    "dependents": 0
+  },
+  "0xe8b73b90ba294f8e200e4cf897cb7dc3": {
+    "hash": "0xe8b73b90ba294f8e200e4cf897cb7dc3",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8103,
+      "fold.bend": 89990,
+      "regex.bend": 157767
+    },
+    "name": "bend-kit-regex",
+    "version": "0.10.0.0",
+    "desc": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex",
+    "ts": 1796857493081,
+    "dependents": 0
+  },
+  "0x742d8d8e8102488529781baa37a6888e": {
+    "hash": "0x742d8d8e8102488529781baa37a6888e",
+    "files": {
+      "Dyn.bend": 5195,
+      "Frp.bend": 24320,
+      "LAWS.bend": 27337,
+      "LICENSE": 1065,
+      "Ops.bend": 5310,
+      "PROOF.bend": 32472,
+      "PROPOSED.bend": 1002,
+      "Package.bend": 797,
+      "Web.bend": 36903,
+      "proof/Dyn.bend": 26725,
+      "proof/Events.bend": 38408,
+      "proof/Logic.bend": 5083,
+      "proof/Ops.bend": 11242,
+      "proof/Order.bend": 23021,
+      "proof/Web.bend": 46524
+    },
+    "name": "hhefesto-frp",
+    "version": "1.0.0.0",
+    "desc": "bend-frp on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796851222122,
+    "dependents": 0
+  },
+  "0xdf99b6556f6a200b682107b9456be3b6": {
+    "hash": "0xdf99b6556f6a200b682107b9456be3b6",
+    "files": {
+      "LICENSE": 1065,
+      "Package.bend": 456,
+      "Time.bend": 9501
+    },
+    "name": "hhefesto-time",
+    "version": "1.1.0.0",
+    "desc": "bend-time on the Bend hub, so that an import of",
+    "ts": 1796851220373,
+    "dependents": 0
+  },
+  "0xb11290fe1d6fdc33cbc0dc7dbbe423e4": {
+    "hash": "0xb11290fe1d6fdc33cbc0dc7dbbe423e4",
+    "files": {
+      "Case.bend": 107721,
+      "LICENSE": 1065,
+      "PROOF.bend": 5918,
+      "PROPOSED.bend": 1472,
+      "Package.bend": 632,
+      "Text.bend": 7677
+    },
+    "name": "hhefesto-text",
+    "version": "1.0.1.0",
+    "desc": "bend-text on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796851218699,
+    "dependents": 0
+  },
+  "0xaa36bbc48a440f5ebd1a4307cfaa4bd5": {
+    "hash": "0xaa36bbc48a440f5ebd1a4307cfaa4bd5",
+    "files": {
+      "Codec.bend": 13667,
+      "Json.bend": 39718,
+      "LICENSE": 1065,
+      "PROOF.bend": 21058,
+      "PROPOSED.bend": 755,
+      "Package.bend": 706,
+      "Real.bend": 6817
+    },
+    "name": "hhefesto-json",
+    "version": "1.0.1.0",
+    "desc": "bend-json on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796851210601,
+    "dependents": 0
+  },
+  "0x56c904a05b3c08333921dd05f80e49ed": {
+    "hash": "0x56c904a05b3c08333921dd05f80e49ed",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8102,
+      "fold.bend": 89990,
+      "regex.bend": 157785
+    },
+    "name": "bend-kit-regex",
+    "version": "0.9.0.4",
+    "desc": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex",
+    "ts": 1796843474425,
+    "dependents": 0
+  },
+  "0x52150ded266f8cb1e6b4f2be59b41d91": {
+    "hash": "0x52150ded266f8cb1e6b4f2be59b41d91",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 7212,
+      "hpack.bend": 23732,
+      "http2.bend": 63518,
+      "huffman.bend": 26339
+    },
+    "name": "bend-kit-http2",
+    "version": "0.6.0.5",
+    "desc": "RFC 9113 HTTP/2 client and frames, with RFC 7541 HPACK over packed Bytes.",
+    "ts": 1796836584433,
+    "dependents": 0
+  },
+  "0x29bb9b85907c218a9c497f9789d06748": {
+    "hash": "0x29bb9b85907c218a9c497f9789d06748",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 7212,
+      "hpack.bend": 23344,
+      "http2.bend": 63518,
+      "huffman.bend": 26339
+    },
+    "name": "bend-kit-http2",
+    "version": "0.6.0.4",
+    "desc": "RFC 9113 HTTP/2 client and frames, with RFC 7541 HPACK over packed Bytes.",
+    "ts": 1796826703440,
+    "dependents": 0
+  },
   "0x092fb321e0bc3bfd46a50d47768757f0": {
     "hash": "0x092fb321e0bc3bfd46a50d47768757f0",
     "files": {
@@ -3234,7 +3444,7 @@
     "version": "0.3.3.3",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795732647480,
-    "dependents": 112
+    "dependents": 119
   },
   "0x5f3b2cd639b1da7233d7ef0e921e4bc5": {
     "hash": "0x5f3b2cd639b1da7233d7ef0e921e4bc5",
@@ -9667,10 +9877,10 @@
       "shared.bend": 12297
     },
     "name": "bend-lint-api",
-    "version": "0.3.8.0",
+    "version": "0.3.9.0",
     "desc": "",
     "ts": 1795028374957,
-    "dependents": 2
+    "dependents": 3
   },
   "0xda2c3ef989ea20b0751946884b7c6eef": {
     "hash": "0xda2c3ef989ea20b0751946884b7c6eef",
@@ -40322,7 +40532,7 @@
     "version": "0.1.0.0",
     "desc": "Generated by gen.py from UCD 17.0.0. Do not edit.",
     "ts": 1790362349414,
-    "dependents": 44
+    "dependents": 49
   },
   "0x675b00007c6529c96bc50fe604cbdba2": {
     "hash": "0x675b00007c6529c96bc50fe604cbdba2",
