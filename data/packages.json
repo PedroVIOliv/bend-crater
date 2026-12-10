@@ -1,4 +1,157 @@
 {
+  "0x51fcb9ed394058d315c8a3e0d4c27ada": {
+    "hash": "0x51fcb9ed394058d315c8a3e0d4c27ada",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 11081,
+      "address.bend": 9213,
+      "bip39.bend": 5176,
+      "bitcoin.bend": 14618,
+      "english.bend": 13330,
+      "psbt.bend": 18309,
+      "sighash.bend": 7546,
+      "tx.bend": 11110
+    },
+    "name": "bend-kit-bitcoin",
+    "version": "0.1.4.0",
+    "desc": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, BIP143/BIP341 sighashes, PSBT, addresses, and BIP39 mnemonics. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+    "ts": 1796926378257,
+    "dependents": 0
+  },
+  "0x25eb8ee8a9756a77bb5ad8cc673f0fa8": {
+    "hash": "0x25eb8ee8a9756a77bb5ad8cc673f0fa8",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 9309,
+      "address.bend": 9213,
+      "bitcoin.bend": 10176,
+      "psbt.bend": 18309,
+      "sighash.bend": 7546,
+      "tx.bend": 11110
+    },
+    "name": "bend-kit-bitcoin",
+    "version": "0.1.3.0",
+    "desc": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, BIP143/BIP341 sighashes, PSBT, and addresses. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+    "ts": 1796925583724,
+    "dependents": 0
+  },
+  "0x04483c14093d7980f1aebf5979875c5b": {
+    "hash": "0x04483c14093d7980f1aebf5979875c5b",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 7014,
+      "bitcoin.bend": 5556,
+      "psbt.bend": 18309,
+      "sighash.bend": 7546,
+      "tx.bend": 11110
+    },
+    "name": "bend-kit-bitcoin",
+    "version": "0.1.2.0",
+    "desc": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, BIP143/BIP341 sighashes, and PSBT. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+    "ts": 1796923829550,
+    "dependents": 0
+  },
+  "0x60e46720aff40d72f996bffcc38640f4": {
+    "hash": "0x60e46720aff40d72f996bffcc38640f4",
+    "files": {
+      "LAWS.bend": 661,
+      "LICENSE": 11350,
+      "PROOF.bend": 29082,
+      "README.md": 2192,
+      "base58.bend": 4500,
+      "publish.bend": 222
+    },
+    "name": "bend-kit-base58",
+    "version": "0.1.0.1",
+    "desc": "Base58 with the Bitcoin alphabet, for addresses, WIF keys, and extended keys, with proven round trips. Source: https://github.com/paymog/bend-kit/tree/main/base58",
+    "ts": 1796923286462,
+    "dependents": 2
+  },
+  "0x8a07af159232f1d81d0ad791a8354c9c": {
+    "hash": "0x8a07af159232f1d81d0ad791a8354c9c",
+    "files": {
+      "LAWS.bend": 1129,
+      "LICENSE": 11350,
+      "PROOF.bend": 42445,
+      "README.md": 2358,
+      "bech32.bend": 8386,
+      "publish.bend": 234
+    },
+    "name": "bend-kit-bech32",
+    "version": "0.1.0.1",
+    "desc": "Bech32 and Bech32m (BIP173, BIP350) for SegWit and Taproot addresses, with proven round trip and canonical decode. Source: https://github.com/paymog/bend-kit/tree/main/bech32",
+    "ts": 1796923151369,
+    "dependents": 2
+  },
+  "0x89fcec55051c5c036c08dbae987db10d": {
+    "hash": "0x89fcec55051c5c036c08dbae987db10d",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 4659,
+      "bitcoin.bend": 5523,
+      "sighash.bend": 7546,
+      "tx.bend": 11110
+    },
+    "name": "bend-kit-bitcoin",
+    "version": "0.1.1.0",
+    "desc": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, and BIP143/BIP341 sighashes. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+    "ts": 1796921543869,
+    "dependents": 0
+  },
+  "0x98a1d714ff27c3fab6bf165d7b9fa699": {
+    "hash": "0x98a1d714ff27c3fab6bf165d7b9fa699",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 2670,
+      "bitcoin.bend": 1336,
+      "tx.bend": 11110
+    },
+    "name": "bend-kit-bitcoin",
+    "version": "0.1.0.0",
+    "desc": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid and wtxid. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+    "ts": 1796920205451,
+    "dependents": 0
+  },
+  "0x1b072824afa830a05bd00c2377912202": {
+    "hash": "0x1b072824afa830a05bd00c2377912202",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 2175,
+      "bech32.bend": 8386
+    },
+    "name": "bend-kit-bech32",
+    "version": "0.1.0.0",
+    "desc": "Bech32 and Bech32m (BIP173, BIP350) for SegWit and Taproot addresses, with proven round trip and canonical decode. Source: https://github.com/paymog/bend-kit/tree/main/bech32",
+    "ts": 1796919879857,
+    "dependents": 0
+  },
+  "0x6810cd3731a60d6fff71462c9e75871e": {
+    "hash": "0x6810cd3731a60d6fff71462c9e75871e",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 2009,
+      "base58.bend": 4500
+    },
+    "name": "bend-kit-base58",
+    "version": "0.1.0.0",
+    "desc": "Base58 with the Bitcoin alphabet, for addresses, WIF keys, and extended keys, with proven round trips. Source: https://github.com/paymog/bend-kit/tree/main/base58",
+    "ts": 1796916084718,
+    "dependents": 0
+  },
+  "0xe7d6a3638ee8f8e95f7450cb7efc7d9a": {
+    "hash": "0xe7d6a3638ee8f8e95f7450cb7efc7d9a",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8103,
+      "fold.bend": 89990,
+      "regex.bend": 158449
+    },
+    "name": "bend-kit-regex",
+    "version": "0.11.0.0",
+    "desc": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex",
+    "ts": 1796915477873,
+    "dependents": 0
+  },
   "0x0a8a19092447b41ee79b75c814107bc7": {
     "hash": "0x0a8a19092447b41ee79b75c814107bc7",
     "files": {
@@ -1521,7 +1674,7 @@
     "version": "0.3.3.5",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1796706335245,
-    "dependents": 0
+    "dependents": 7
   },
   "0x2ce98a4060c5dd7e90aef4e8af9737d6": {
     "hash": "0x2ce98a4060c5dd7e90aef4e8af9737d6",
@@ -3444,7 +3597,7 @@
     "version": "0.3.3.3",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795732647480,
-    "dependents": 119
+    "dependents": 120
   },
   "0x5f3b2cd639b1da7233d7ef0e921e4bc5": {
     "hash": "0x5f3b2cd639b1da7233d7ef0e921e4bc5",
@@ -8859,7 +9012,7 @@
     "version": "0.1.5.1",
     "desc": "Proved laws that relate Word and U32 arithmetic to Nat. Source: https://github.com/paymog/bend-kit/tree/main/lemmas",
     "ts": 1795200496577,
-    "dependents": 5
+    "dependents": 7
   },
   "0x0b8797948d574489f1e8db4f32cc464b": {
     "hash": "0x0b8797948d574489f1e8db4f32cc464b",
@@ -24361,7 +24514,7 @@
     "version": "0.8.0.0",
     "desc": "bend-mathlib: machine-checked lemmas for Bend 2 (Nat, Bool, List, String, Maybe, equality, order, algebra, permutations, sorting, machine words); import one module, e.g. bend-mathlib@0.8.0.0/nat.bend.",
     "ts": 1793204092513,
-    "dependents": 15
+    "dependents": 17
   },
   "0x4205241c820f278e5d2fb5255c89a6a1": {
     "hash": "0x4205241c820f278e5d2fb5255c89a6a1",
@@ -24654,7 +24807,7 @@
     "version": "0.2.2.2",
     "desc": "Digests, HMAC, HKDF, PBKDF2, scrypt, AEAD, and RSA and ECDSA signatures through OpenSSL 3 libcrypto, plus OS secure random bytes. Source: https://github.com/paymog/bend-kit/tree/main/crypto",
     "ts": 1793149766450,
-    "dependents": 122
+    "dependents": 127
   },
   "0xa5b0f53eaf9c9d7c9694e326ca453a91": {
     "hash": "0xa5b0f53eaf9c9d7c9694e326ca453a91",
@@ -40532,7 +40685,7 @@
     "version": "0.1.0.0",
     "desc": "Generated by gen.py from UCD 17.0.0. Do not edit.",
     "ts": 1790362349414,
-    "dependents": 49
+    "dependents": 50
   },
   "0x675b00007c6529c96bc50fe604cbdba2": {
     "hash": "0x675b00007c6529c96bc50fe604cbdba2",
