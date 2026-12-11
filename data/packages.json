@@ -1,4 +1,403 @@
 {
+  "0xaf2a15f66f8f66e7efe99e83c808e17e": {
+    "hash": "0xaf2a15f66f8f66e7efe99e83c808e17e",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 13031,
+      "address.bend": 9213,
+      "bip32.bend": 8916,
+      "bip39.bend": 5176,
+      "bitcoin.bend": 24526,
+      "english.bend": 13330,
+      "psbt.bend": 18309,
+      "sighash.bend": 7546,
+      "tx.bend": 11110
+    },
+    "name": "bend-kit-bitcoin",
+    "version": "0.1.6.0",
+    "desc": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, BIP143/BIP341 sighashes, PSBT, addresses, BIP39 mnemonics, and BIP32 HD keys. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+    "ts": 1796980983306,
+    "dependents": 0
+  },
+  "0xfb98e2e9abd5c7efaa400e52f3fda1dc": {
+    "hash": "0xfb98e2e9abd5c7efaa400e52f3fda1dc",
+    "files": {
+      "Case.bend": 107721,
+      "LICENSE": 1065,
+      "PROOF.bend": 7933,
+      "PROPOSED.bend": 2550,
+      "Package.bend": 834,
+      "Text.bend": 10421,
+      "Uni.bend": 307848
+    },
+    "name": "hhefesto-text",
+    "version": "1.3.0.0",
+    "desc": "bend-text on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796979289931,
+    "dependents": 0
+  },
+  "0x0d2711824ec661600d7194be73438b4a": {
+    "hash": "0x0d2711824ec661600d7194be73438b4a",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 2566,
+      "effs/secp256k1.c": 16983,
+      "effs/secp256k1.js": 12340,
+      "secp256k1.bend": 4229
+    },
+    "name": "bend-kit-secp256k1",
+    "version": "0.1.0.0",
+    "desc": "ECDSA, BIP340 Schnorr signatures, and BIP32/BIP341 key tweaks on secp256k1 through libsecp256k1. Source: https://github.com/paymog/bend-kit/tree/main/secp256k1",
+    "ts": 1796978001981,
+    "dependents": 1
+  },
+  "0x3ae624b70460f2de079f60f2e668331c": {
+    "hash": "0x3ae624b70460f2de079f60f2e668331c",
+    "files": {
+      "Case.bend": 107721,
+      "LICENSE": 1065,
+      "PROOF.bend": 7897,
+      "PROPOSED.bend": 2121,
+      "Package.bend": 834,
+      "Text.bend": 9896,
+      "Uni.bend": 307848
+    },
+    "name": "hhefesto-text",
+    "version": "1.2.0.0",
+    "desc": "bend-text on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796977691815,
+    "dependents": 0
+  },
+  "0xc5cffdc3610e006cecbf120df37f1132": {
+    "hash": "0xc5cffdc3610e006cecbf120df37f1132",
+    "files": {
+      "Dyn.bend": 5195,
+      "Frp.bend": 24320,
+      "Kit.bend": 12253,
+      "LAWS.bend": 27337,
+      "LICENSE": 1065,
+      "Ops.bend": 5310,
+      "PROOF.bend": 32472,
+      "PROPOSED.bend": 1002,
+      "Package.bend": 887,
+      "Web.bend": 37658,
+      "proof/Dyn.bend": 26725,
+      "proof/Events.bend": 38408,
+      "proof/Logic.bend": 5083,
+      "proof/Ops.bend": 11242,
+      "proof/Order.bend": 23021,
+      "proof/Web.bend": 46524
+    },
+    "name": "hhefesto-frp",
+    "version": "1.1.0.0",
+    "desc": "bend-frp on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796977186194,
+    "dependents": 0
+  },
+  "0xdb1a48217ce90c2b3cea359bdd495c4e": {
+    "hash": "0xdb1a48217ce90c2b3cea359bdd495c4e",
+    "files": {
+      "Cm.bend": 86261,
+      "Ent.bend": 67958,
+      "LICENSE": 1065,
+      "Md.bend": 72055,
+      "PROOF.bend": 14781,
+      "PROPOSED.bend": 726,
+      "Package.bend": 687
+    },
+    "name": "hhefesto-markdown",
+    "version": "1.2.0.0",
+    "desc": "bend-md on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796974392578,
+    "dependents": 0
+  },
+  "0x94b1bbc26dd43f84f84a73c8f8594930": {
+    "hash": "0x94b1bbc26dd43f84f84a73c8f8594930",
+    "files": {
+      "Case.bend": 107721,
+      "LICENSE": 1065,
+      "PROOF.bend": 5918,
+      "PROPOSED.bend": 1472,
+      "Package.bend": 809,
+      "Text.bend": 9064,
+      "Uni.bend": 245333
+    },
+    "name": "hhefesto-text",
+    "version": "1.1.0.0",
+    "desc": "bend-text on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796974193719,
+    "dependents": 1
+  },
+  "0x5669ebce18a2cf0f90eecf1cb877185d": {
+    "hash": "0x5669ebce18a2cf0f90eecf1cb877185d",
+    "files": {
+      "Cm.bend": 88616,
+      "Ent.bend": 67958,
+      "LICENSE": 1065,
+      "Md.bend": 72055,
+      "PROOF.bend": 14781,
+      "PROPOSED.bend": 726,
+      "Package.bend": 687
+    },
+    "name": "hhefesto-markdown",
+    "version": "1.1.0.0",
+    "desc": "bend-md on the Bend hub: every module of it, so that an import of any",
+    "ts": 1796973320500,
+    "dependents": 0
+  },
+  "0x5373b51232bd779207e26f1299a4339a": {
+    "hash": "0x5373b51232bd779207e26f1299a4339a",
+    "files": {
+      "LICENSE": 1065,
+      "Package.bend": 456,
+      "Time.bend": 20934
+    },
+    "name": "hhefesto-time",
+    "version": "1.2.0.0",
+    "desc": "bend-time on the Bend hub, so that an import of",
+    "ts": 1796969778175,
+    "dependents": 0
+  },
+  "0xd8f78d43ad6dce1ec2db1281435eb7a0": {
+    "hash": "0xd8f78d43ad6dce1ec2db1281435eb7a0",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 11081,
+      "address.bend": 9213,
+      "bip39.bend": 5176,
+      "bitcoin.bend": 14618,
+      "english.bend": 13330,
+      "psbt.bend": 18309,
+      "sighash.bend": 7546,
+      "tx.bend": 11110
+    },
+    "name": "bend-kit-bitcoin",
+    "version": "0.1.5.0",
+    "desc": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, BIP143/BIP341 sighashes, PSBT, addresses, and BIP39 mnemonics. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+    "ts": 1796965373224,
+    "dependents": 0
+  },
+  "0x2a49dc2b8e024c334df80537531b01df": {
+    "hash": "0x2a49dc2b8e024c334df80537531b01df",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 1193,
+      "form.bend": 1550,
+      "multipart.bend": 24283,
+      "publish.bend": 191
+    },
+    "name": "bend-kit-multipart",
+    "version": "0.4.1.0",
+    "desc": "multipart/form-data (RFC 7578): encode and stream-decode over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/multipart",
+    "ts": 1796965322186,
+    "dependents": 0
+  },
+  "0x97bb17111c93eca25ae1256eefaad125": {
+    "hash": "0x97bb17111c93eca25ae1256eefaad125",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 3758,
+      "crypto.bend": 6834,
+      "effs/crypto.c": 33766,
+      "effs/crypto.js": 22739
+    },
+    "name": "bend-kit-crypto",
+    "version": "0.2.3.0",
+    "desc": "Digests, HMAC, HKDF, PBKDF2, scrypt, AEAD, and RSA and ECDSA signatures through OpenSSL 3 libcrypto, plus OS secure random bytes. Source: https://github.com/paymog/bend-kit/tree/main/crypto",
+    "ts": 1796964333802,
+    "dependents": 3
+  },
+  "0x0f4c90ca7b38fcb135001407d071eb2c": {
+    "hash": "0x0f4c90ca7b38fcb135001407d071eb2c",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 1711,
+      "router.bend": 19574,
+      "target.bend": 7184
+    },
+    "name": "bend-kit-router",
+    "version": "0.2.0.1",
+    "desc": "Prepared HTTP routes with exact paths, validated registration, and path-first method selection. Source: https://github.com/paymog/bend-kit/tree/main/router",
+    "ts": 1796955960192,
+    "dependents": 0
+  },
+  "0xdda80d47d17289415d26c23a64910a81": {
+    "hash": "0xdda80d47d17289415d26c23a64910a81",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 1193,
+      "form.bend": 1550,
+      "multipart.bend": 24283,
+      "publish.bend": 191
+    },
+    "name": "bend-kit-multipart",
+    "version": "0.4.0.0",
+    "desc": "multipart/form-data (RFC 7578): encode and stream-decode over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/multipart",
+    "ts": 1796955426640,
+    "dependents": 0
+  },
+  "0x1faa3a37f3ee9c9d4bd49a89c7013e77": {
+    "hash": "0x1faa3a37f3ee9c9d4bd49a89c7013e77",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 1077,
+      "url.bend": 18671
+    },
+    "name": "bend-kit-url",
+    "version": "0.4.2.0",
+    "desc": "URL parsing, resolution, and percent-encoding (RFC 3986). Source: https://github.com/paymog/bend-kit/tree/main/url",
+    "ts": 1796951149793,
+    "dependents": 0
+  },
+  "0xfbf7b84f598dd7438d398865e24a433f": {
+    "hash": "0xfbf7b84f598dd7438d398865e24a433f",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 8103,
+      "fold.bend": 89990,
+      "regex.bend": 162202
+    },
+    "name": "bend-kit-regex",
+    "version": "0.11.0.1",
+    "desc": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex",
+    "ts": 1796950852004,
+    "dependents": 0
+  },
+  "0x23a07bd70899e9301c257dd7747672f5": {
+    "hash": "0x23a07bd70899e9301c257dd7747672f5",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 919,
+      "csv.bend": 11037
+    },
+    "name": "bend-kit-csv",
+    "version": "0.3.0.4",
+    "desc": "CSV (RFC 4180) over bytes: a record cursor, a whole-document parse, and an encoder. Source: https://github.com/paymog/bend-kit/tree/main/csv",
+    "ts": 1796949542777,
+    "dependents": 0
+  },
+  "0x9723178d6eb34ef44894f6d6656cab71": {
+    "hash": "0x9723178d6eb34ef44894f6d6656cab71",
+    "files": {
+      "LAWS.bend": 25362,
+      "LICENSE": 11350,
+      "PROOF.bend": 238839,
+      "README.md": 3655,
+      "collections.bend": 409,
+      "deque-pop-proof.bend": 7517,
+      "deque.bend": 8091,
+      "heap-inventory-proof.bend": 7784,
+      "heap-order-proof.bend": 6077,
+      "heap-sort-proof.bend": 5605,
+      "heap.bend": 3784,
+      "hmap.bend": 6996,
+      "nat_order.bend": 70058,
+      "omap-balance-bridge.bend": 12155,
+      "omap-weight-words.bend": 4808,
+      "omap.bend": 7722,
+      "order.bend": 626,
+      "vec-array-proof.bend": 11106,
+      "vec-list-model.bend": 5843,
+      "vec-refinement-proof.bend": 4379,
+      "vec-word-proof.bend": 8699,
+      "vec.bend": 3622
+    },
+    "name": "bend-kit-collections",
+    "version": "0.3.0.0",
+    "desc": "Generic collections: maps, a vector, a deque and a priority queue. Source: https://github.com/paymog/bend-kit/tree/main/collections",
+    "ts": 1796937951160,
+    "dependents": 0
+  },
+  "0x2346fd206ca55d53d776d9eb4e73155b": {
+    "hash": "0x2346fd206ca55d53d776d9eb4e73155b",
+    "files": {
+      "LAWS.bend": 25167,
+      "LICENSE": 11350,
+      "PROOF.bend": 239017,
+      "README.md": 3421,
+      "collections.bend": 409,
+      "deque-pop-proof.bend": 7517,
+      "deque.bend": 8091,
+      "heap-inventory-proof.bend": 7784,
+      "heap-order-proof.bend": 6077,
+      "heap-sort-proof.bend": 5605,
+      "heap.bend": 3784,
+      "hmap.bend": 6996,
+      "nat_order.bend": 70058,
+      "omap-balance-bridge.bend": 12155,
+      "omap-weight-words.bend": 4808,
+      "omap.bend": 7722,
+      "order.bend": 626,
+      "vec.bend": 3622
+    },
+    "name": "bend-kit-collections",
+    "version": "0.2.0.0",
+    "desc": "Generic collections: maps, a vector, a deque and a priority queue. Source: https://github.com/paymog/bend-kit/tree/main/collections",
+    "ts": 1796937457309,
+    "dependents": 0
+  },
+  "0x270918a112d8d0c44312380f880b1fd1": {
+    "hash": "0x270918a112d8d0c44312380f880b1fd1",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 1569,
+      "tar.bend": 27925
+    },
+    "name": "bend-kit-tar",
+    "version": "0.3.0.4",
+    "desc": "tar archives (POSIX ustar with PAX path and size records) of regular files and directories over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/tar",
+    "ts": 1796936455967,
+    "dependents": 0
+  },
+  "0x805a3ecd5716c7624514e40f21af5d40": {
+    "hash": "0x805a3ecd5716c7624514e40f21af5d40",
+    "files": {
+      "LAWS.bend": 138,
+      "LICENSE": 11350,
+      "PROOF.bend": 213,
+      "README.md": 7610,
+      "heap-inventory-proof.bend": 7822,
+      "queue-inventory-proof.bend": 15094,
+      "queue.bend": 5565,
+      "queue_laws.bend": 13323,
+      "queue_proof.bend": 21051,
+      "recurrence.bend": 1831,
+      "recurrence_laws.bend": 2180,
+      "recurrence_proof.bend": 4552,
+      "scheduler.bend": 272
+    },
+    "name": "bend-kit-scheduler",
+    "version": "0.5.0.0",
+    "desc": "Pure deadline queues and bounded fixed-rate/fixed-delay recurrence over exact clock ticks.",
+    "ts": 1796935542130,
+    "dependents": 0
+  },
+  "0x42ccf781b5402dc205fe40b5b1c781d9": {
+    "hash": "0x42ccf781b5402dc205fe40b5b1c781d9",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 4699,
+      "resources.bend": 2759
+    },
+    "name": "bend-kit-resources",
+    "version": "0.1.0.1",
+    "desc": "Bounded capacity pools with affine reservations: reserve, release, split, and combine.",
+    "ts": 1796934377093,
+    "dependents": 0
+  },
+  "0x295194e8f7031f725fc982125441e608": {
+    "hash": "0x295194e8f7031f725fc982125441e608",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 14995,
+      "crdt.bend": 17087
+    },
+    "name": "bend-kit-crdt",
+    "version": "0.2.3.6",
+    "desc": "Replicated data types: grow-only and positive-negative counters with proved merges. Source: https://github.com/paymog/bend-kit/tree/main/crdt",
+    "ts": 1796934048887,
+    "dependents": 0
+  },
   "0x51fcb9ed394058d315c8a3e0d4c27ada": {
     "hash": "0x51fcb9ed394058d315c8a3e0d4c27ada",
     "files": {
@@ -65,7 +464,7 @@
     "version": "0.1.0.1",
     "desc": "Base58 with the Bitcoin alphabet, for addresses, WIF keys, and extended keys, with proven round trips. Source: https://github.com/paymog/bend-kit/tree/main/base58",
     "ts": 1796923286462,
-    "dependents": 2
+    "dependents": 4
   },
   "0x8a07af159232f1d81d0ad791a8354c9c": {
     "hash": "0x8a07af159232f1d81d0ad791a8354c9c",
@@ -81,7 +480,7 @@
     "version": "0.1.0.1",
     "desc": "Bech32 and Bech32m (BIP173, BIP350) for SegWit and Taproot addresses, with proven round trip and canonical decode. Source: https://github.com/paymog/bend-kit/tree/main/bech32",
     "ts": 1796923151369,
-    "dependents": 2
+    "dependents": 4
   },
   "0x89fcec55051c5c036c08dbae987db10d": {
     "hash": "0x89fcec55051c5c036c08dbae987db10d",
@@ -299,7 +698,7 @@
     "version": "1.0.1.0",
     "desc": "bend-text on the Bend hub: every module of it, so that an import of any",
     "ts": 1796851218699,
-    "dependents": 0
+    "dependents": 1
   },
   "0xaa36bbc48a440f5ebd1a4307cfaa4bd5": {
     "hash": "0xaa36bbc48a440f5ebd1a4307cfaa4bd5",
@@ -1674,7 +2073,7 @@
     "version": "0.3.3.5",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1796706335245,
-    "dependents": 7
+    "dependents": 9
   },
   "0x2ce98a4060c5dd7e90aef4e8af9737d6": {
     "hash": "0x2ce98a4060c5dd7e90aef4e8af9737d6",
@@ -3516,7 +3915,7 @@
     "version": "0.3.0.3",
     "desc": "CBOR (RFC 8949) values encoded and decoded over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/cbor",
     "ts": 1795734117885,
-    "dependents": 1
+    "dependents": 2
   },
   "0x05acb84fe7d232c08b57d385772acf76": {
     "hash": "0x05acb84fe7d232c08b57d385772acf76",
@@ -3597,7 +3996,7 @@
     "version": "0.3.3.3",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795732647480,
-    "dependents": 120
+    "dependents": 126
   },
   "0x5f3b2cd639b1da7233d7ef0e921e4bc5": {
     "hash": "0x5f3b2cd639b1da7233d7ef0e921e4bc5",
@@ -8863,7 +9262,7 @@
     "version": "0.1.6.0",
     "desc": "Generic collections: maps, a vector, a deque and a priority queue. Source: https://github.com/paymog/bend-kit/tree/main/collections",
     "ts": 1795215816771,
-    "dependents": 71
+    "dependents": 72
   },
   "0xdbb8f0e6f7815a8e55eae3129b6e3659": {
     "hash": "0xdbb8f0e6f7815a8e55eae3129b6e3659",
@@ -9012,7 +9411,7 @@
     "version": "0.1.5.1",
     "desc": "Proved laws that relate Word and U32 arithmetic to Nat. Source: https://github.com/paymog/bend-kit/tree/main/lemmas",
     "ts": 1795200496577,
-    "dependents": 7
+    "dependents": 9
   },
   "0x0b8797948d574489f1e8db4f32cc464b": {
     "hash": "0x0b8797948d574489f1e8db4f32cc464b",
@@ -24514,7 +24913,7 @@
     "version": "0.8.0.0",
     "desc": "bend-mathlib: machine-checked lemmas for Bend 2 (Nat, Bool, List, String, Maybe, equality, order, algebra, permutations, sorting, machine words); import one module, e.g. bend-mathlib@0.8.0.0/nat.bend.",
     "ts": 1793204092513,
-    "dependents": 17
+    "dependents": 20
   },
   "0x4205241c820f278e5d2fb5255c89a6a1": {
     "hash": "0x4205241c820f278e5d2fb5255c89a6a1",
@@ -24807,7 +25206,7 @@
     "version": "0.2.2.2",
     "desc": "Digests, HMAC, HKDF, PBKDF2, scrypt, AEAD, and RSA and ECDSA signatures through OpenSSL 3 libcrypto, plus OS secure random bytes. Source: https://github.com/paymog/bend-kit/tree/main/crypto",
     "ts": 1793149766450,
-    "dependents": 127
+    "dependents": 128
   },
   "0xa5b0f53eaf9c9d7c9694e326ca453a91": {
     "hash": "0xa5b0f53eaf9c9d7c9694e326ca453a91",
@@ -38596,7 +38995,7 @@
     "version": "0.4.1.0",
     "desc": "URL parsing, resolution, and percent-encoding (RFC 3986). Source: https://github.com/paymog/bend-kit/tree/main/url",
     "ts": 1790526635864,
-    "dependents": 198
+    "dependents": 199
   },
   "0xa3dc0f6e3963608e4608a1017272cf4f": {
     "hash": "0xa3dc0f6e3963608e4608a1017272cf4f",
@@ -40685,7 +41084,7 @@
     "version": "0.1.0.0",
     "desc": "Generated by gen.py from UCD 17.0.0. Do not edit.",
     "ts": 1790362349414,
-    "dependents": 50
+    "dependents": 51
   },
   "0x675b00007c6529c96bc50fe604cbdba2": {
     "hash": "0x675b00007c6529c96bc50fe604cbdba2",
