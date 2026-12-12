@@ -1,4 +1,83 @@
 {
+  "0xa5ce40d9edb6ee5c0c61d17b2efd1119": {
+    "hash": "0xa5ce40d9edb6ee5c0c61d17b2efd1119",
+    "files": {
+      "LAWS.bend": 5134,
+      "LICENSE": 1094,
+      "PROOF.bend": 21381,
+      "README.md": 10459,
+      "batch.bend": 1560,
+      "d1.bend": 3077,
+      "decode.bend": 11954,
+      "orm.bend": 18594,
+      "publish.bend": 346,
+      "schema.bend": 5911,
+      "src/ast.bend": 3178,
+      "src/compile.bend": 13527,
+      "src/schema.bend": 7862
+    },
+    "name": "apparent-bend-orm",
+    "version": "0.0.1.0",
+    "desc": "Pure typed SQLite query builder, Cloudflare D1 batch encoder/decoder, and formal proofs for Bend2.",
+    "ts": 1797086561738,
+    "dependents": 0
+  },
+  "0x62b52d7278b7e8d169267cc3e37ca77d": {
+    "hash": "0x62b52d7278b7e8d169267cc3e37ca77d",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 5050,
+      "f64.bend": 63913,
+      "powers.bend": 64073
+    },
+    "name": "bend-kit-f64",
+    "version": "0.1.4.3",
+    "desc": "IEEE 754 binary64 arithmetic and square root. Source: https://github.com/paymog/bend-kit/tree/main/f64",
+    "ts": 1797080653878,
+    "dependents": 0
+  },
+  "0x72e4ddbe14b76e37eb5f47df9ee88b39": {
+    "hash": "0x72e4ddbe14b76e37eb5f47df9ee88b39",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 5050,
+      "f64.bend": 63135,
+      "powers.bend": 64073
+    },
+    "name": "bend-kit-f64",
+    "version": "0.1.4.2",
+    "desc": "IEEE 754 binary64 arithmetic and square root. Source: https://github.com/paymog/bend-kit/tree/main/f64",
+    "ts": 1797063862893,
+    "dependents": 0
+  },
+  "0x12e9793f77e0b638fc012bf09e87025b": {
+    "hash": "0x12e9793f77e0b638fc012bf09e87025b",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 5050,
+      "f64.bend": 63161,
+      "powers.bend": 64073
+    },
+    "name": "bend-kit-f64",
+    "version": "0.1.4.1",
+    "desc": "IEEE 754 binary64 arithmetic and square root. Source: https://github.com/paymog/bend-kit/tree/main/f64",
+    "ts": 1797060782940,
+    "dependents": 0
+  },
+  "0x0734d084a47230fce5bde88631f47d32": {
+    "hash": "0x0734d084a47230fce5bde88631f47d32",
+    "files": {
+      "LICENSE": 11350,
+      "README.md": 1641,
+      "pure.bend": 23753,
+      "redis.bend": 34712
+    },
+    "name": "bend-kit-redis",
+    "version": "0.5.1.2",
+    "desc": "Redis and Valkey client: RESP3 over TCP or TLS, with pipelining and a pool. Source: https://github.com/paymog/bend-kit/tree/main/redis",
+    "ts": 1797058254319,
+    "dependents": 0
+  },
   "0x12177f36558ea1a8cd5f700a2ff6933f": {
     "hash": "0x12177f36558ea1a8cd5f700a2ff6933f",
     "files": {
@@ -1405,7 +1484,7 @@
     "version": "0.45.1.6",
     "desc": "HTTP/1.1 and HTTP/2 client, with an HTTP/1.1 server. Source: https://github.com/paymog/bend-kit/tree/main/http",
     "ts": 1796817799095,
-    "dependents": 1
+    "dependents": 2
   },
   "0x6f31a9b990e7a99f446f883b9fff6c1a": {
     "hash": "0x6f31a9b990e7a99f446f883b9fff6c1a",
@@ -3618,7 +3697,7 @@
     "version": "0.8.1.0",
     "desc": "DNS host lookup. Source: https://github.com/paymog/bend-kit/tree/main/dns",
     "ts": 1795873252543,
-    "dependents": 12
+    "dependents": 13
   },
   "0x7b7f0fddc5864dd347b6cd27c5010025": {
     "hash": "0x7b7f0fddc5864dd347b6cd27c5010025",
@@ -3753,7 +3832,7 @@
     "version": "0.4.9.0",
     "desc": "Byte-exact TCP, UDP, and TLS sockets. Source: https://github.com/paymog/bend-kit/tree/main/wire",
     "ts": 1795803414068,
-    "dependents": 17
+    "dependents": 18
   },
   "0x1d4b2535e6491657ff96658aa477419b": {
     "hash": "0x1d4b2535e6491657ff96658aa477419b",
@@ -4463,7 +4542,7 @@
     "version": "0.7.3.2",
     "desc": "JSON values, parsed and encoded as RFC 8259. Source: https://github.com/paymog/bend-kit/tree/main/json",
     "ts": 1795734237392,
-    "dependents": 40
+    "dependents": 41
   },
   "0xca891e69639533341ba7ff9e767b9df8": {
     "hash": "0xca891e69639533341ba7ff9e767b9df8",
@@ -4611,7 +4690,7 @@
     "version": "0.3.3.3",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795732647480,
-    "dependents": 143
+    "dependents": 145
   },
   "0x5f3b2cd639b1da7233d7ef0e921e4bc5": {
     "hash": "0x5f3b2cd639b1da7233d7ef0e921e4bc5",
