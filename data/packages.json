@@ -1,4 +1,16 @@
 {
+  "0x2ea7d0da084a045dccdbd4acf1233947": {
+    "hash": "0x2ea7d0da084a045dccdbd4acf1233947",
+    "files": {
+      "main.bend": 60,
+      "sub/a.bend": 20
+    },
+    "name": null,
+    "version": null,
+    "desc": "",
+    "ts": 1797450699485,
+    "dependents": 0
+  },
   "0x0844eac98651ff4f1b20d796422eea66": {
     "hash": "0x0844eac98651ff4f1b20d796422eea66",
     "files": {
