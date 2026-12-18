@@ -1,4 +1,24 @@
 {
+  "0x1fa18605879d9f91e4f8bd58833580a3": {
+    "hash": "0x1fa18605879d9f91e4f8bd58833580a3",
+    "files": {
+      "LAWS.bend": 9609,
+      "LICENSE": 1065,
+      "PROOF.bend": 29917,
+      "README.md": 2152,
+      "ast.bend": 4634,
+      "cron.bend": 976,
+      "format.bend": 1586,
+      "match.bend": 3061,
+      "parse.bend": 6171,
+      "publish.bend": 355
+    },
+    "name": "apparent-bend-cron",
+    "version": "0.1.0.0",
+    "desc": "Pure, formally verified 5-field POSIX/Vixie cron parser, canonical formatter, and UTC matcher for Bend2.",
+    "ts": 1797598766583,
+    "dependents": 0
+  },
   "0x4aa368603b04cd219a5f0922f31404e5": {
     "hash": "0x4aa368603b04cd219a5f0922f31404e5",
     "files": {
