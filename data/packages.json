@@ -1,4 +1,50 @@
 {
+  "0xfd3d075802ae2530601e71909dc4e468": {
+    "hash": "0xfd3d075802ae2530601e71909dc4e468",
+    "files": {
+      "LAWS.bend": 979,
+      "LICENSE": 1070,
+      "PROOF.bend": 127469,
+      "README.md": 3310,
+      "SPEC.bend": 16737
+    },
+    "name": "bereston-utf8-spec",
+    "version": "1.0.0.0",
+    "desc": "",
+    "ts": 1797654478245,
+    "dependents": 0
+  },
+  "0x7416fd5d3aaa4d160ba8eab2354272c3": {
+    "hash": "0x7416fd5d3aaa4d160ba8eab2354272c3",
+    "files": {
+      "LAWS.bend": 1129,
+      "LICENSE": 11350,
+      "PROOF.bend": 48205,
+      "README.md": 2358,
+      "bech32.bend": 8386,
+      "publish.bend": 234
+    },
+    "name": "bend-kit-bech32",
+    "version": "0.1.0.2",
+    "desc": "Bech32 and Bech32m (BIP173, BIP350) for SegWit and Taproot addresses, with proven round trip and canonical decode. Source: https://github.com/paymog/bend-kit/tree/main/bech32",
+    "ts": 1797649861911,
+    "dependents": 0
+  },
+  "0xdc3438cfc5648ff016ec5f2c0ce2ea94": {
+    "hash": "0xdc3438cfc5648ff016ec5f2c0ce2ea94",
+    "files": {
+      "LAWS.bend": 979,
+      "LICENSE": 1070,
+      "PROOF.bend": 127469,
+      "README.md": 3281,
+      "SPEC.bend": 16737
+    },
+    "name": "bereston-utf8-spec",
+    "version": "0.0.0.2",
+    "desc": "",
+    "ts": 1797645548402,
+    "dependents": 0
+  },
   "0x2fecdcf3bd3e47f8eb6b399f9b3bd83a": {
     "hash": "0x2fecdcf3bd3e47f8eb6b399f9b3bd83a",
     "files": {
@@ -12337,7 +12383,7 @@
     "version": "0.1.5.1",
     "desc": "Proved laws that relate Word and U32 arithmetic to Nat. Source: https://github.com/paymog/bend-kit/tree/main/lemmas",
     "ts": 1795200496577,
-    "dependents": 9
+    "dependents": 10
   },
   "0x0b8797948d574489f1e8db4f32cc464b": {
     "hash": "0x0b8797948d574489f1e8db4f32cc464b",
@@ -27839,7 +27885,7 @@
     "version": "0.8.0.0",
     "desc": "bend-mathlib: machine-checked lemmas for Bend 2 (Nat, Bool, List, String, Maybe, equality, order, algebra, permutations, sorting, machine words); import one module, e.g. bend-mathlib@0.8.0.0/nat.bend.",
     "ts": 1793204092513,
-    "dependents": 20
+    "dependents": 21
   },
   "0x4205241c820f278e5d2fb5255c89a6a1": {
     "hash": "0x4205241c820f278e5d2fb5255c89a6a1",
