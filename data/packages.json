@@ -1,4 +1,72 @@
 {
+  "0x2fecdcf3bd3e47f8eb6b399f9b3bd83a": {
+    "hash": "0x2fecdcf3bd3e47f8eb6b399f9b3bd83a",
+    "files": {
+      "LAWS.bend": 20981,
+      "LICENSE": 1094,
+      "PROOF.bend": 82078,
+      "README.md": 15831,
+      "batch.bend": 1318,
+      "compiler/ast.bend": 15273,
+      "compiler/compile.bend": 30686,
+      "compiler/ddl.bend": 13356,
+      "compiler/diff.bend": 24318,
+      "compiler/emit.bend": 6376,
+      "compiler/migrate.bend": 14508,
+      "compiler/parallel.bend": 2729,
+      "compiler/schema.bend": 13415,
+      "compiler/spec.bend": 14444,
+      "d1.bend": 4065,
+      "d1/batch.bend": 6881,
+      "d1/cli.bend": 7839,
+      "d1/client.bend": 15990,
+      "d1/decode.bend": 16853,
+      "ddl.bend": 19613,
+      "decode.bend": 2853,
+      "orm.bend": 25741,
+      "publish.bend": 395,
+      "schema.bend": 14532
+    },
+    "name": "apparent-bend-orm",
+    "version": "0.5.0.0",
+    "desc": "Pure typed SQLite query builder, DDL/migration compiler, Cloudflare D1 batch encoder/decoder, and formal proofs for Bend2.",
+    "ts": 1797635506628,
+    "dependents": 0
+  },
+  "0xa751a4cac829db9931cff93a43d832ab": {
+    "hash": "0xa751a4cac829db9931cff93a43d832ab",
+    "files": {
+      "LAWS.bend": 17973,
+      "LICENSE": 1094,
+      "PROOF.bend": 41209,
+      "README.md": 15831,
+      "batch.bend": 1318,
+      "compiler/ast.bend": 4616,
+      "compiler/compile.bend": 20466,
+      "compiler/ddl.bend": 12483,
+      "compiler/diff.bend": 24318,
+      "compiler/emit.bend": 6376,
+      "compiler/migrate.bend": 14508,
+      "compiler/parallel.bend": 2729,
+      "compiler/schema.bend": 13415,
+      "compiler/spec.bend": 14444,
+      "d1.bend": 4065,
+      "d1/batch.bend": 6881,
+      "d1/cli.bend": 7839,
+      "d1/client.bend": 15990,
+      "d1/decode.bend": 16853,
+      "ddl.bend": 18985,
+      "decode.bend": 2853,
+      "orm.bend": 21815,
+      "publish.bend": 395,
+      "schema.bend": 14532
+    },
+    "name": "apparent-bend-orm",
+    "version": "0.4.0.0",
+    "desc": "Pure typed SQLite query builder, DDL/migration compiler, Cloudflare D1 batch encoder/decoder, and formal proofs for Bend2.",
+    "ts": 1797626769597,
+    "dependents": 0
+  },
   "0x1fa18605879d9f91e4f8bd58833580a3": {
     "hash": "0x1fa18605879d9f91e4f8bd58833580a3",
     "files": {
@@ -3648,7 +3716,7 @@
     "version": "0.45.1.6",
     "desc": "HTTP/1.1 and HTTP/2 client, with an HTTP/1.1 server. Source: https://github.com/paymog/bend-kit/tree/main/http",
     "ts": 1796817799095,
-    "dependents": 7
+    "dependents": 9
   },
   "0x6f31a9b990e7a99f446f883b9fff6c1a": {
     "hash": "0x6f31a9b990e7a99f446f883b9fff6c1a",
@@ -6706,7 +6774,7 @@
     "version": "0.7.3.2",
     "desc": "JSON values, parsed and encoded as RFC 8259. Source: https://github.com/paymog/bend-kit/tree/main/json",
     "ts": 1795734237392,
-    "dependents": 46
+    "dependents": 48
   },
   "0xca891e69639533341ba7ff9e767b9df8": {
     "hash": "0xca891e69639533341ba7ff9e767b9df8",
@@ -6854,7 +6922,7 @@
     "version": "0.3.3.3",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1795732647480,
-    "dependents": 155
+    "dependents": 157
   },
   "0x5f3b2cd639b1da7233d7ef0e921e4bc5": {
     "hash": "0x5f3b2cd639b1da7233d7ef0e921e4bc5",
