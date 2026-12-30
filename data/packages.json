@@ -1,4 +1,381 @@
 {
+  "0x7f7bddc7edcf55e707ea91dec957f56d": {
+    "hash": "0x7f7bddc7edcf55e707ea91dec957f56d",
+    "files": {
+      "LICENSE": 1074,
+      "README.md": 1253,
+      "main.bend": 6253,
+      "src/facts.bend": 17311,
+      "src/fixed.bend": 8890,
+      "src/js.bend": 5864,
+      "src/lazy.bend": 565,
+      "src/lex.bend": 10659,
+      "src/octets.bend": 8639,
+      "src/parse.bend": 6098,
+      "src/print.bend": 6525,
+      "src/pull.bend": 48402,
+      "src/read.bend": 10111,
+      "src/utf8.bend": 5198,
+      "src/value.bend": 17692
+    },
+    "name": "ezjson",
+    "version": "1.10.0.0",
+    "desc": "ezjson: JSON for Bend 2, with a parser, a printer and a pull cursor",
+    "ts": 1798616645510,
+    "dependents": 0
+  },
+  "0x580d83dcba53b744cf309cb5670fd4aa": {
+    "hash": "0x580d83dcba53b744cf309cb5670fd4aa",
+    "files": {
+      "LICENSE": 1074,
+      "README.md": 2571,
+      "main.bend": 756,
+      "src/add/gone.bend": 1809,
+      "src/add/hub.bend": 14402,
+      "src/add/moves.bend": 6128,
+      "src/add/newest.bend": 5993,
+      "src/add/package.bend": 17952,
+      "src/add/plan.bend": 26285,
+      "src/add/relock.bend": 10594,
+      "src/add/run.bend": 9885,
+      "src/add/world.bend": 7926,
+      "src/doctor/kept.bend": 9740,
+      "src/doctor/plan.bend": 37439,
+      "src/doctor/run.bend": 6428,
+      "src/doctor/world.bend": 5201,
+      "src/ez/app.bend": 6316,
+      "src/ez/build_rev.bend": 140,
+      "src/ez/clock.bend": 1324,
+      "src/ez/cmd.bend": 7530,
+      "src/ez/ends.bend": 4177,
+      "src/ez/gate.bend": 877,
+      "src/ez/key.bend": 2220,
+      "src/ez/line.bend": 10965,
+      "src/ez/named.bend": 14121,
+      "src/ez/prove.bend": 5522,
+      "src/ez/quiet.bend": 3709,
+      "src/ez/sorted.bend": 1480,
+      "src/ez/start.bend": 4023,
+      "src/ez/target.bend": 13448,
+      "src/ez/test.bend": 5085,
+      "src/ez/timer.bend": 2076,
+      "src/ez/verdict.bend": 2481,
+      "src/ez/version.bend": 881,
+      "src/fetch/plan.bend": 32909,
+      "src/fetch/run.bend": 6538,
+      "src/fetch/world.bend": 5201,
+      "src/git/exec.bend": 6544,
+      "src/git/git.bend": 23997,
+      "src/hub/get.bend": 6195,
+      "src/hub/hub.bend": 2212,
+      "src/hub/newest.bend": 1577,
+      "src/init/plan.bend": 11197,
+      "src/init/run.bend": 1020,
+      "src/io/file.bend": 6080,
+      "src/ledger/ignore.bend": 13647,
+      "src/ledger/manifest.bend": 16031,
+      "src/ledger/render.bend": 9501,
+      "src/ledger/upgrade.bend": 7633,
+      "src/lock/along.bend": 19440,
+      "src/lock/asks.bend": 6201,
+      "src/lock/book.bend": 11155,
+      "src/lock/front.bend": 3310,
+      "src/lock/heard.bend": 13077,
+      "src/lock/lock.bend": 35108,
+      "src/lock/open.bend": 22899,
+      "src/lock/plan.bend": 58255,
+      "src/lock/run.bend": 43349,
+      "src/lock/up.bend": 55715,
+      "src/lock/world.bend": 28148,
+      "src/pkg/entry.bend": 3372,
+      "src/pkg/path.bend": 8688,
+      "src/pkg/pkg.bend": 61621,
+      "src/pub/blurb.bend": 4707,
+      "src/pub/plan.bend": 44055,
+      "src/pub/run.bend": 4792,
+      "src/pub/world.bend": 3816,
+      "src/relock/relock.bend": 4009,
+      "src/relock/run.bend": 2642,
+      "src/remove/plan.bend": 7917,
+      "src/remove/relock.bend": 3447,
+      "src/remove/run.bend": 4353,
+      "src/run/bend.bend": 1328,
+      "src/sha/dump.bend": 3829,
+      "src/sha/nar.bend": 15825,
+      "src/share/args.bend": 6515,
+      "src/share/cap.bend": 2690,
+      "src/share/capped.bend": 1524,
+      "src/share/env.bend": 2099,
+      "src/share/exec.bend": 1039,
+      "src/share/pass.bend": 1027,
+      "src/share/pass.c": 1763,
+      "src/share/pass.js": 595,
+      "src/share/pin.bend": 2522,
+      "src/share/say.bend": 8177,
+      "src/share/sha.bend": 5914,
+      "src/share/spin.bend": 2876,
+      "src/toml/toml.bend": 12086,
+      "src/tool/named.bend": 5646,
+      "src/tool/plan.bend": 52069,
+      "src/tool/run.bend": 15998,
+      "src/tool/world.bend": 9228,
+      "src/tree/plan.bend": 15448,
+      "src/tree/run.bend": 2817,
+      "src/tree/walk.bend": 3776,
+      "src/tree/world.bend": 1204,
+      "src/versions/beside.bend": 10897,
+      "src/versions/said.bend": 5641,
+      "src/versions/versions.bend": 27982,
+      "src/ws/doctor.bend": 10857,
+      "src/ws/hop.bend": 4624,
+      "src/ws/joint.bend": 33294,
+      "src/ws/moved.bend": 11964,
+      "src/ws/opened.bend": 7070,
+      "src/ws/pin.bend": 2237,
+      "src/ws/relock.bend": 21853,
+      "src/ws/root.bend": 3986,
+      "src/ws/rounds.bend": 12258,
+      "src/ws/run.bend": 15958,
+      "src/ws/spread.bend": 18126,
+      "src/ws/up.bend": 18057,
+      "src/ws/workspace.bend": 18436
+    },
+    "name": "ezx",
+    "version": "1.54.0.0",
+    "desc": "ezx: ez, the package manager for Bend 2.",
+    "ts": 1798615260434,
+    "dependents": 0
+  },
+  "0x6e1795bceb48be9a15c496b6081a4c6f": {
+    "hash": "0x6e1795bceb48be9a15c496b6081a4c6f",
+    "files": {
+      "LICENSE": 1074,
+      "README.md": 2343,
+      "main.bend": 18859,
+      "src/auth.bend": 628,
+      "src/b64.bend": 2564,
+      "src/body.bend": 2074,
+      "src/cache.bend": 5287,
+      "src/client.bend": 2300,
+      "src/cookie.bend": 20419,
+      "src/cors.bend": 10727,
+      "src/echo.bend": 4827,
+      "src/entities.bend": 67298,
+      "src/fetch.bend": 9377,
+      "src/form.bend": 12496,
+      "src/html.bend": 1850,
+      "src/http.bend": 81489,
+      "src/keep.bend": 2713,
+      "src/next.bend": 11641,
+      "src/nodelay.bend": 923,
+      "src/nodelay.c": 986,
+      "src/nodelay.js": 387,
+      "src/packed.bend": 11242,
+      "src/pct.bend": 3167,
+      "src/pool.bend": 10018,
+      "src/qs.bend": 16211,
+      "src/redirect.bend": 12473,
+      "src/safe.bend": 3163,
+      "src/server.bend": 41091,
+      "src/step.bend": 16464,
+      "src/unescape.bend": 11146,
+      "src/url.bend": 10996,
+      "src/wire.bend": 16139,
+      "src/wirespec.bend": 19132
+    },
+    "name": "ezhttp",
+    "version": "0.38.0.0",
+    "desc": "ezhttp: HTTP/1.1 client and server for Bend 2, with auth, cookie and CORS helpers.",
+    "ts": 1798612550020,
+    "dependents": 0
+  },
+  "0xa25e18d1b5c49b27ac5132dac8cb8aca": {
+    "hash": "0xa25e18d1b5c49b27ac5132dac8cb8aca",
+    "files": {
+      "LICENSE": 1106,
+      "holidays_core.bend": 9663
+    },
+    "name": null,
+    "version": null,
+    "desc": "holidays_core.bend: GENERATED by Decree from holidays_core.py. Do not edit.",
+    "ts": 1798607394891,
+    "dependents": 0
+  },
+  "0xc3e7d3d24d1d9b8b5c72ba263abf1de0": {
+    "hash": "0xc3e7d3d24d1d9b8b5c72ba263abf1de0",
+    "files": {
+      "LICENSE": 1106,
+      "jsonschema_pkg.bend": 897379
+    },
+    "name": null,
+    "version": null,
+    "desc": "jsonschema_pkg.bend: GENERATED by Decree from jsonschema_pkg.py. Do not edit.",
+    "ts": 1798607302021,
+    "dependents": 0
+  },
+  "0xb77aebd03b5eeac1b92899c5c51abf3a": {
+    "hash": "0xb77aebd03b5eeac1b92899c5c51abf3a",
+    "files": {
+      "LICENSE": 1106,
+      "opentelemetry_pkg.bend": 131423
+    },
+    "name": null,
+    "version": null,
+    "desc": "opentelemetry_pkg.bend: GENERATED by Decree from opentelemetry_pkg.py. Do not edit.",
+    "ts": 1798606986436,
+    "dependents": 0
+  },
+  "0xb2c98443e6e615cf20afbba710489da0": {
+    "hash": "0xb2c98443e6e615cf20afbba710489da0",
+    "files": {
+      "LICENSE": 1106,
+      "pycparser_pkg.bend": 367085
+    },
+    "name": null,
+    "version": null,
+    "desc": "pycparser_pkg.bend: GENERATED by Decree from pycparser_pkg.py. Do not edit.",
+    "ts": 1798606947791,
+    "dependents": 0
+  },
+  "0xef8341f0ff5a4f82654b870d170e734a": {
+    "hash": "0xef8341f0ff5a4f82654b870d170e734a",
+    "files": {
+      "LICENSE": 1106,
+      "idna_intranges.bend": 6487
+    },
+    "name": null,
+    "version": null,
+    "desc": "idna_intranges.bend: GENERATED by Decree from idna_intranges.py. Do not edit.",
+    "ts": 1798606852183,
+    "dependents": 0
+  },
+  "0xe5cf1f4c477c0a6e88662734e6dde51f": {
+    "hash": "0xe5cf1f4c477c0a6e88662734e6dde51f",
+    "files": {
+      "LICENSE": 1106,
+      "packaging_core.bend": 3094
+    },
+    "name": null,
+    "version": null,
+    "desc": "packaging_core.bend: GENERATED by Decree from packaging_core.py. Do not edit.",
+    "ts": 1798606762759,
+    "dependents": 0
+  },
+  "0x7d9a7323d4fc8afb2a25641072c8bdbc": {
+    "hash": "0x7d9a7323d4fc8afb2a25641072c8bdbc",
+    "files": {
+      "LICENSE": 1106,
+      "b64.bend": 50801,
+      "bytes.bend": 54450,
+      "coll.bend": 34676,
+      "dyn.bend": 125394,
+      "eff.bend": 2200,
+      "f64.bend": 140907,
+      "hash.bend": 106583,
+      "json.bend": 74045,
+      "py.bend": 443512,
+      "re.bend": 89109,
+      "runtime_pkg.bend": 423,
+      "std.bend": 39733,
+      "uni.bend": 102590
+    },
+    "name": null,
+    "version": null,
+    "desc": "runtime_pkg.bend: Decree pure Bend 2 runtime bundle (0 @unsafe).",
+    "ts": 1798606688865,
+    "dependents": 6
+  },
+  "0x3f5eecc44edcc03a30de0dbde531ee88": {
+    "hash": "0x3f5eecc44edcc03a30de0dbde531ee88",
+    "files": {
+      "LICENSE": 1074,
+      "README.md": 1754,
+      "main.bend": 18687,
+      "src/auth.bend": 628,
+      "src/b64.bend": 2564,
+      "src/body.bend": 2074,
+      "src/cache.bend": 5287,
+      "src/client.bend": 2300,
+      "src/cookie.bend": 20419,
+      "src/cors.bend": 10727,
+      "src/echo.bend": 4827,
+      "src/entities.bend": 67298,
+      "src/fetch.bend": 9377,
+      "src/form.bend": 12496,
+      "src/html.bend": 1850,
+      "src/http.bend": 79444,
+      "src/keep.bend": 2713,
+      "src/nodelay.bend": 923,
+      "src/nodelay.c": 986,
+      "src/nodelay.js": 387,
+      "src/packed.bend": 11242,
+      "src/pct.bend": 3167,
+      "src/pool.bend": 10018,
+      "src/qs.bend": 16211,
+      "src/redirect.bend": 12473,
+      "src/safe.bend": 3163,
+      "src/server.bend": 29682,
+      "src/step.bend": 12498,
+      "src/unescape.bend": 11146,
+      "src/url.bend": 10996,
+      "src/wire.bend": 16139,
+      "src/wirespec.bend": 19132
+    },
+    "name": "ezhttp",
+    "version": "0.37.0.0",
+    "desc": "ezhttp: HTTP/1.1 client and server for Bend 2, with auth, cookie and CORS helpers.",
+    "ts": 1798601783890,
+    "dependents": 0
+  },
+  "0x4b8d27b104d022a50de107755317963b": {
+    "hash": "0x4b8d27b104d022a50de107755317963b",
+    "files": {
+      "LICENSE": 1074,
+      "README.md": 1400,
+      "main.bend": 7549,
+      "src/clock.bend": 9304,
+      "src/dir.bend": 4876,
+      "src/effs/clock.c": 1019,
+      "src/effs/clock.js": 460,
+      "src/effs/dir.c": 3209,
+      "src/effs/dir.js": 1278,
+      "src/effs/rename.c": 2524,
+      "src/effs/rename.js": 1181,
+      "src/errno.bend": 5607,
+      "src/list.bend": 2390,
+      "src/step.bend": 4848,
+      "src/str.bend": 13789,
+      "src/sys.bend": 11354,
+      "src/text.bend": 5891
+    },
+    "name": "ezsys",
+    "version": "0.7.0.0",
+    "desc": "ezsys: system helpers for Bend 2: whole-file reads and atomic saves,",
+    "ts": 1798601725306,
+    "dependents": 0
+  },
+  "0x80f584eb125ca27214dd9063d62f187c": {
+    "hash": "0x80f584eb125ca27214dd9063d62f187c",
+    "files": {
+      "LICENSE": 1074,
+      "README.md": 1249,
+      "main.bend": 5967,
+      "src/facts.bend": 17311,
+      "src/fixed.bend": 8890,
+      "src/js.bend": 5864,
+      "src/lazy.bend": 565,
+      "src/lex.bend": 14051,
+      "src/parse.bend": 7927,
+      "src/print.bend": 6525,
+      "src/pull.bend": 48402,
+      "src/value.bend": 17724
+    },
+    "name": "ezjson",
+    "version": "1.9.0.0",
+    "desc": "ezjson: JSON for Bend 2, with a parser, a printer and a pull cursor",
+    "ts": 1798601695734,
+    "dependents": 0
+  },
   "0xda74b3c020a334d4fb6421da23621ac2": {
     "hash": "0xda74b3c020a334d4fb6421da23621ac2",
     "files": {
@@ -2364,7 +2741,7 @@
     "version": "1.7.0.0",
     "desc": "snap: run programs from Bend 2 with argv as a list of strings, no shell.",
     "ts": 1798494061460,
-    "dependents": 12
+    "dependents": 13
   },
   "0x87e9ff5c96e7433c56f69aef1eef169e": {
     "hash": "0x87e9ff5c96e7433c56f69aef1eef169e",
@@ -2405,7 +2782,7 @@
     "version": "0.33.0.0",
     "desc": "ezhttp: HTTP/1.1 client and server for Bend 2, with auth, cookie and CORS helpers.",
     "ts": 1798493681068,
-    "dependents": 14
+    "dependents": 15
   },
   "0xe53d47c1685d82cd1ec35b43d3714756": {
     "hash": "0xe53d47c1685d82cd1ec35b43d3714756",
@@ -2859,7 +3236,7 @@
     "version": "0.10.0.0",
     "desc": "shake: a proven command-line argument parser for Bend 2, with subcommands and help.",
     "ts": 1798489806398,
-    "dependents": 18
+    "dependents": 19
   },
   "0x91fd50e3677c7a52a86adb09c00e5004": {
     "hash": "0x91fd50e3677c7a52a86adb09c00e5004",
@@ -17428,7 +17805,7 @@
     "version": "0.4.9.0",
     "desc": "Byte-exact TCP, UDP, and TLS sockets. Source: https://github.com/paymog/bend-kit/tree/main/wire",
     "ts": 1795803414068,
-    "dependents": 47
+    "dependents": 49
   },
   "0x1d4b2535e6491657ff96658aa477419b": {
     "hash": "0x1d4b2535e6491657ff96658aa477419b",
@@ -26239,7 +26616,7 @@
     "version": "0.11.0.0",
     "desc": "eztoml: TOML for Bend 2, a proven parser and renderer for TOML documents.",
     "ts": 1794854573428,
-    "dependents": 36
+    "dependents": 37
   },
   "0x597f8af3f77d8983aacfa076df42d235": {
     "hash": "0x597f8af3f77d8983aacfa076df42d235",
@@ -26259,7 +26636,7 @@
     "version": "1.5.0.0",
     "desc": "ezjson: JSON for Bend 2, with a parser, a printer and a pull cursor",
     "ts": 1794851520419,
-    "dependents": 45
+    "dependents": 46
   },
   "0x391cc0066bd18b3b1fbf0005e4f14c71": {
     "hash": "0x391cc0066bd18b3b1fbf0005e4f14c71",
@@ -48436,7 +48813,7 @@
     "version": "0.6.0.2",
     "desc": "DNS codec and host lookup. Source: https://github.com/paymog/bend-kit/tree/main/dns",
     "ts": 1791573096469,
-    "dependents": 26
+    "dependents": 28
   },
   "0x37dffd823fd9cfaa0f8d0b8861238158": {
     "hash": "0x37dffd823fd9cfaa0f8d0b8861238158",
@@ -51579,7 +51956,7 @@
     "version": "1.0.0.0",
     "desc": "",
     "ts": 1790749366540,
-    "dependents": 21
+    "dependents": 22
   },
   "0x64aa7934c3659ee6a818595494b38921": {
     "hash": "0x64aa7934c3659ee6a818595494b38921",
@@ -51649,7 +52026,7 @@
     "version": "0.3.2.0",
     "desc": "Byte buffers packed four bytes to a U32, with bounds-checked access. Source: https://github.com/paymog/bend-kit/tree/main/bytes",
     "ts": 1790737289169,
-    "dependents": 132
+    "dependents": 134
   },
   "0x1165a11c4b59570a35a777cf76f3a6f4": {
     "hash": "0x1165a11c4b59570a35a777cf76f3a6f4",
