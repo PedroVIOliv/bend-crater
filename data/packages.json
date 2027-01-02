@@ -1,4 +1,119 @@
 {
+  "0x131ded39c0cb799d791e5b8c1e19a5be": {
+    "hash": "0x131ded39c0cb799d791e5b8c1e19a5be",
+    "files": {
+      "LICENSE": 1102,
+      "main.bend": 29657
+    },
+    "name": "bendtorch-load",
+    "version": "3.1.0.0",
+    "desc": "Temporary loading-only exception: bend-ml-binary-read is foreign C/JavaScript. No file with laws imports this module.",
+    "ts": 1798870401728,
+    "dependents": 0
+  },
+  "0x0a151fd880c6a51807601c5694260b4a": {
+    "hash": "0x0a151fd880c6a51807601c5694260b4a",
+    "files": {
+      "LICENSE": 1102,
+      "main.bend": 153754
+    },
+    "name": "bendtorch-gpu",
+    "version": "3.1.0.0",
+    "desc": "BendTorch's layers with their work on the GPU (bend-ml-tensor-gpu): the same layers, types and bits as",
+    "ts": 1798870398336,
+    "dependents": 0
+  },
+  "0x69b40da11e13ad885218fe3bb3d81f57": {
+    "hash": "0x69b40da11e13ad885218fe3bb3d81f57",
+    "files": {
+      "LICENSE": 1102,
+      "main.bend": 33889
+    },
+    "name": "bendtorch-fast",
+    "version": "3.1.0.0",
+    "desc": "BendTorch's layers over bend-ml-tensor-fork: the same layers, types and bits as torch/main.bend's, faster where the",
+    "ts": 1798870393259,
+    "dependents": 0
+  },
+  "0xc9071e703a08e15b5d3e43b83de7a2e2": {
+    "hash": "0xc9071e703a08e15b5d3e43b83de7a2e2",
+    "files": {
+      "LAWS.bend": 35056,
+      "LICENSE": 1102,
+      "PROOF.bend": 163758,
+      "dtype.bend": 27900,
+      "main.bend": 280015,
+      "package.bend": 469,
+      "save.bend": 4709,
+      "spec.bend": 8397,
+      "tensor.bend": 31856
+    },
+    "name": "bendtorch",
+    "version": "3.1.0.0",
+    "desc": "The entry to publish: `bend package.bend --publish <name>@<version>` sends this file and everything it imports, so",
+    "ts": 1798870385999,
+    "dependents": 3
+  },
+  "0x0e25b83edcbfe6951afa75f5da3c5af1": {
+    "hash": "0x0e25b83edcbfe6951afa75f5da3c5af1",
+    "files": {
+      "LICENSE": 1072,
+      "README.md": 24828,
+      "format.bend": 33154,
+      "gen.bend": 19728,
+      "guard.bend": 47589,
+      "main.bend": 91696,
+      "package.bend": 924,
+      "prompt.bend": 19492,
+      "tok.bend": 29492,
+      "tok3.bend": 15771,
+      "unicode.bend": 16379
+    },
+    "name": "bend-ml-llama",
+    "version": "0.5.0.0",
+    "desc": "The entry to publish: `bend package.bend --publish bend-ml-llama@<version>`, from llama/, sends this file and",
+    "ts": 1798862610650,
+    "dependents": 0
+  },
+  "0xbc4a2fe62ebf6652172aad86d96efe6c": {
+    "hash": "0xbc4a2fe62ebf6652172aad86d96efe6c",
+    "files": {
+      "LICENSE": 1072,
+      "README.md": 13271,
+      "main.bend": 28493
+    },
+    "name": "bend-ml-tensor-fork",
+    "version": "0.1.7.4",
+    "desc": "bend-ml-tensor-fork: bend-ml-tensor-array's products, with the parallel blocks sharing their operands; and par1..par4,",
+    "ts": 1798862593010,
+    "dependents": 1
+  },
+  "0x8c50b08cebc65f0fa509618ce8c5d887": {
+    "hash": "0x8c50b08cebc65f0fa509618ce8c5d887",
+    "files": {
+      "LICENSE": 1072,
+      "README.md": 12532,
+      "main.bend": 67357
+    },
+    "name": "bend-ml-tensor-gpu",
+    "version": "0.1.5.5",
+    "desc": "bend-ml-tensor-gpu: tensor-array's products on the GPU, with tensor-array's bits.",
+    "ts": 1798862584633,
+    "dependents": 1
+  },
+  "0x6ca0045bcca2a22873c613aa84e6eb23": {
+    "hash": "0x6ca0045bcca2a22873c613aa84e6eb23",
+    "files": {
+      "LICENSE": 1072,
+      "README.md": 22309,
+      "main.bend": 176404
+    },
+    "name": "bend-ml-tensor-array",
+    "version": "0.1.22.1",
+    "desc": "bend-ml-tensor-array: tensors over a flat Array<F32>, with the shape in the type.",
+    "ts": 1798862154932,
+    "dependents": 5
+  },
   "0x9bdf5ec96c67bdc3031ddd0b44de44c5": {
     "hash": "0x9bdf5ec96c67bdc3031ddd0b44de44c5",
     "files": {
@@ -42496,7 +42611,7 @@
     "version": "0.1.20.0",
     "desc": "bend-ml-tensor-array: tensors over a flat Array<F32>, with the shape in the type.",
     "ts": 1794014861914,
-    "dependents": 18
+    "dependents": 19
   },
   "0xe7cbe6684dd31616b6b8e2f83096a120": {
     "hash": "0xe7cbe6684dd31616b6b8e2f83096a120",
@@ -42729,7 +42844,7 @@
     "version": "0.2.0.1",
     "desc": "bend-ml-binary-read: little-endian F32 numbers from a file, read straight into an Array<F32>.",
     "ts": 1793965243857,
-    "dependents": 5
+    "dependents": 6
   },
   "0xee9c895588f324c3d6d34fd0d503daaf": {
     "hash": "0xee9c895588f324c3d6d34fd0d503daaf",
@@ -48189,7 +48304,7 @@
     "version": "0.1.2.0",
     "desc": "bend-ml-nat-lemmas: Nat and List lemmas, proved, that Bend's Base does not have.",
     "ts": 1792884639901,
-    "dependents": 9
+    "dependents": 10
   },
   "0x5240900a1da5d0b346237e15fbea87a9": {
     "hash": "0x5240900a1da5d0b346237e15fbea87a9",
@@ -52995,7 +53110,7 @@
     "version": "0.1.3.0",
     "desc": "bend-ml-bpe-tokenizer: byte-level BPE with a proved roundtrip.",
     "ts": 1792163254232,
-    "dependents": 6
+    "dependents": 7
   },
   "0x90859c4c8057ca356750f70618fd2ed4": {
     "hash": "0x90859c4c8057ca356750f70618fd2ed4",
